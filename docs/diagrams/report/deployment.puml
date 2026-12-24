@@ -1,0 +1,25 @@
+@startuml
+skinparam dpi 220
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 13
+skinparam backgroundColor white
+left to right direction
+node "Phone / desktop browser" {
+ artifact "React PWA" as W
+}
+node "Host with Docker Compose (CPU only)" {
+ node "backend" {
+  artifact "FastAPI + ONNX Runtime" as B
+  artifact "model.onnx" as M
+ }
+ database "PostgreSQL + pgvector" as P
+ database "MinIO" as S
+}
+cloud "LLM provider" as L
+W --> B : HTTPS
+B --> P
+B --> S
+B --> L
+M .. B
+@enduml

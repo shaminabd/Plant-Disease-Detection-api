@@ -1,0 +1,31 @@
+@startuml
+skinparam dpi 220
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 13
+skinparam backgroundColor white
+skinparam nodesep 25
+skinparam ranksep 35
+skinparam componentStyle uml2
+component "React PWA" as W
+package "FastAPI application (one deployable)" {
+  component "API layer" as A #FFE0B2
+  component "Diagnosis\nchecks, ONNX classifier,\nrejection, Grad-CAM" as D #BBDEFB
+  component "Recommendation\nretriever, generator,\nbaseline lookup" as R #C8E6C9
+  component "Platform\nauth, history,\nstorage adapter" as P #FFE0B2
+}
+database "PostgreSQL\n+ pgvector" as DB
+database "MinIO" as M
+cloud "LLM API" as L
+component "Offline: ML pipeline,\nknowledge indexer" as O #F5F5F5
+W --> A : HTTPS
+A --> D
+A --> R
+A --> P
+R --> L : text only
+R --> DB
+P --> DB
+P --> M
+O ..> D : model.onnx
+O ..> DB : passages
+@enduml
