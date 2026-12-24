@@ -1,0 +1,18 @@
+{
+  "classes": 38,
+  "lab_images": 5700,
+  "split": {
+    "train": 4013,
+    "val": 869,
+    "test": 818
+  },
+  "leaf_groups_shared_between_parts": 0,
+  "photos_without_leaf_record": 1671,
+  "field_images": 2566,
+  "field_skipped_broken_or_duplicate": 12,
+  "field_identical_to_lab": 0,
+  "cpu": "x86_64",
+  "lab_per_class_max": 150,
+  "torch": "2.16.0+cu132",
+  "seed": 42
+}
