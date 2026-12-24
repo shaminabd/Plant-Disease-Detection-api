@@ -1,0 +1,11 @@
+{
+  "model": "mobilenetv3_large",
+  "images": 200,
+  "same_top1": 200,
+  "same_top1_serving_preprocessing": 200,
+  "onnx_ms_median": 5.5,
+  "onnx_ms_p95": 6.2,
+  "torch_ms_median": 12.7,
+  "cpu": "x86_64",
+  "note": "model time only, no upload or heatmap"
+}

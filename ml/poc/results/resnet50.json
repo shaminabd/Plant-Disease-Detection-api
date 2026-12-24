@@ -1,0 +1,106 @@
+{
+  "model": "resnet50",
+  "C": 0.1,
+  "temperature": 0.8,
+  "val": {
+    "n": 869,
+    "classes": 38,
+    "accuracy": 0.9228998849252014,
+    "accuracy_ci95": [
+      0.903337169159954,
+      0.9390103567318757
+    ],
+    "top3_accuracy": 0.9827387802071347,
+    "macro_f1": 0.920512676263877,
+    "ece": 0.010707202557178557
+  },
+  "lab_test": {
+    "n": 818,
+    "classes": 38,
+    "accuracy": 0.9339853300733496,
+    "accuracy_ci95": [
+      0.9168704156479217,
+      0.9498777506112469
+    ],
+    "top3_accuracy": 0.9877750611246944,
+    "macro_f1": 0.9342252601087592,
+    "ece": 0.03719324237851471
+  },
+  "field": {
+    "n": 2566,
+    "classes": 28,
+    "accuracy": 0.17731878409976617,
+    "accuracy_ci95": [
+      0.16212003117692908,
+      0.19173811379579112
+    ],
+    "top3_accuracy": 0.3706157443491816,
+    "macro_f1": 0.16300325011738218,
+    "ece": 0.5595560361887455
+  },
+  "threshold_val": [
+    {
+      "threshold": 0.3,
+      "answered": 0.9930955120828538,
+      "accuracy_of_answered": 0.9258400926998841
+    },
+    {
+      "threshold": 0.5,
+      "answered": 0.9574223245109321,
+      "accuracy_of_answered": 0.9471153846153846
+    },
+    {
+      "threshold": 0.6,
+      "answered": 0.9309551208285386,
+      "accuracy_of_answered": 0.9555006180469716
+    },
+    {
+      "threshold": 0.7,
+      "answered": 0.9010356731875719,
+      "accuracy_of_answered": 0.9642401021711366
+    },
+    {
+      "threshold": 0.8,
+      "answered": 0.8676639815880323,
+      "accuracy_of_answered": 0.9748010610079576
+    },
+    {
+      "threshold": 0.9,
+      "answered": 0.7813578826237054,
+      "accuracy_of_answered": 0.9882179675994109
+    }
+  ],
+  "threshold_field": [
+    {
+      "threshold": 0.3,
+      "answered": 0.9731098986749805,
+      "accuracy_of_answered": 0.1802162595114137
+    },
+    {
+      "threshold": 0.5,
+      "answered": 0.8020265003897116,
+      "accuracy_of_answered": 0.19144800777453838
+    },
+    {
+      "threshold": 0.6,
+      "answered": 0.6901792673421668,
+      "accuracy_of_answered": 0.19875776397515527
+    },
+    {
+      "threshold": 0.7,
+      "answered": 0.5861262665627436,
+      "accuracy_of_answered": 0.2074468085106383
+    },
+    {
+      "threshold": 0.8,
+      "answered": 0.4773967264224474,
+      "accuracy_of_answered": 0.21714285714285714
+    },
+    {
+      "threshold": 0.9,
+      "answered": 0.3526890101325019,
+      "accuracy_of_answered": 0.23314917127071824
+    }
+  ],
+  "minutes": 8.3
+}
