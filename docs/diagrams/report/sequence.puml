@@ -1,0 +1,38 @@
+@startuml
+skinparam dpi 220
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 13
+skinparam backgroundColor white
+skinparam sequenceMessageAlign left
+skinparam ParticipantPadding 8
+autonumber
+actor User as U
+participant "PWA" as W
+participant "API" as A
+participant "Diagnosis" as D
+participant "Recommendation" as R
+database "DB / MinIO" as S
+participant "LLM" as L
+U -> W : photo
+W -> A : POST /diagnose
+A -> D : check and classify
+alt invalid file
+ A --> W : 422 + reason
+else confidence below T or not a leaf
+ A --> W : status "retake" + candidates
+else accepted
+ A -> S : save photo, heatmap, top-3
+ A --> W : status "ok", diagnosis_id
+ W -> A : POST /recommend
+ A -> R : diagnosis_id, language
+ R -> S : search passages
+ alt passages found
+  R -> L : passages (text only)
+  L --> R : advice (on failure: lookup table)
+  R --> W : advice + references + disclaimer
+ else no passage
+  R --> W : "no verified advice"
+ end
+end
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+skinparam dpi 220
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 13
+skinparam backgroundColor white
+left to right direction
+skinparam nodesep 12
+skinparam ranksep 55
+actor Visitor as V
+actor "Registered user" as U
+actor "Team" as T
+actor "LLM service" as L
+rectangle "Plant Disease AI" {
+ usecase "UC-01/02 Register, log in" as A
+ usecase "UC-04 Scan leaf photo" as S
+ usecase "UC-06 Get diagnosis" as D
+ usecase "UC-07 Retake request" as R
+ usecase "UC-09/10 Get advice with sources" as G
+ usecase "UC-11/12 View, delete history" as H
+ usecase "UC-03 Choose language" as C
+ usecase "UC-14/15 Build knowledge base,\ntrain and evaluate" as K
+}
+V --> A
+U --> S
+U --> G
+U --> H
+U --> C
+S ..> D : <<include>>
+R ..> D : <<extend>>
+G --> L
+T --> K
+@enduml

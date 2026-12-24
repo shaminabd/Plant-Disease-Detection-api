@@ -1,0 +1,20 @@
+@startuml
+skinparam dpi 220
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 13
+skinparam backgroundColor white
+start
+:Receive photo;
+if (JPEG/PNG, <= 10 MB, >= 224 px?) then (no)
+ :422 with reason;
+ stop
+endif
+:Classify (ONNX);
+if (top-1 confidence >= T?) then (no)
+ :status "retake"\n+ 3 candidates;
+else (yes)
+ :status "ok" + top-3\n(+ heatmap, planned);
+endif
+stop
+@enduml

@@ -1,0 +1,44 @@
+@startuml
+skinparam dpi 220
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 13
+skinparam backgroundColor white
+hide circle
+hide empty members
+skinparam linetype ortho
+skinparam nodesep 35
+skinparam ranksep 40
+entity users {
+ id, email, password_hash, language
+}
+entity diagnoses {
+ id, user_id, photo_key,
+ status, top3, model_version
+}
+entity advice {
+ id, diagnosis_id, language, mode
+}
+entity advice_references {
+ advice_id, passage_id
+}
+entity passages {
+ id, source_id, text, embedding
+}
+entity sources {
+ id, title, url, licence_note
+}
+entity baseline_advice {
+ disease_class, language, source_id
+}
+entity feedback {
+ diagnosis_id, helpful
+}
+users ||-r-o{ diagnoses
+diagnoses ||-r-o{ advice
+advice ||-r-o{ advice_references
+diagnoses ||-d-o{ feedback
+passages ||-u-o{ advice_references
+sources ||-r-o{ passages
+sources ||-d-o{ baseline_advice
+@enduml

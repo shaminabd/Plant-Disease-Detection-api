@@ -1,0 +1,19 @@
+@startuml
+skinparam dpi 220
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 13
+skinparam backgroundColor white
+left to right direction
+actor "Visitor /\nregistered user" as U
+rectangle "**Plant Disease AI**\nPWA + REST API" as S #E3F2FD
+cloud "Language model\nservice (external)" as L
+actor "Team\n(offline)" as T
+database "Datasets and\nknowledge sources" as D
+U --> S : photo, language,\nlogin
+S --> U : diagnosis, heatmap,\nadvice, history
+S --> L : text only
+L --> S : advice text
+D ..> T
+T ..> S : model, index
+@enduml
