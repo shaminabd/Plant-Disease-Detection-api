@@ -1,0 +1,97 @@
+{
+ "model": "efficientnet_b0-f00f8d26",
+ "threshold": 0.95,
+ "dark_below": 35.0,
+ "blurry_below": 25.0,
+ "sets": {
+  "good_lab": {
+   "n": 200,
+   "rejected": 0.045,
+   "answers": {
+    "ok": 191,
+    "low_confidence": 6,
+    "dark": 2,
+    "blurry": 1
+   },
+   "brightness_p5_p50": [
+    91.7,
+    120.8
+   ],
+   "sharpness_p5_p50_p95": [
+    195.2,
+    3475.4,
+    8664.4
+   ]
+  },
+  "field": {
+   "n": 200,
+   "rejected": 0.765,
+   "answers": {
+    "low_confidence": 96,
+    "not_a_leaf": 50,
+    "ok": 47,
+    "invalid_too_small": 7
+   },
+   "brightness_p5_p50": [
+    80.4,
+    121.7
+   ],
+   "sharpness_p5_p50_p95": [
+    117.9,
+    470.7,
+    1229.7
+   ]
+  },
+  "not_a_leaf": {
+   "n": 200,
+   "rejected": 1.0,
+   "answers": {
+    "not_a_leaf": 195,
+    "dark": 3,
+    "blurry": 2
+   },
+   "brightness_p5_p50": [
+    59.7,
+    118.9
+   ],
+   "sharpness_p5_p50_p95": [
+    68.8,
+    664.4,
+    2200.7
+   ]
+  },
+  "blurred_lab": {
+   "n": 200,
+   "rejected": 1.0,
+   "answers": {
+    "blurry": 198,
+    "dark": 2
+   },
+   "brightness_p5_p50": [
+    91.7,
+    120.7
+   ],
+   "sharpness_p5_p50_p95": [
+    1.6,
+    1.9,
+    2.2
+   ]
+  },
+  "dark_lab": {
+   "n": 200,
+   "rejected": 1.0,
+   "answers": {
+    "dark": 200
+   },
+   "brightness_p5_p50": [
+    14.8,
+    19.8
+   ],
+   "sharpness_p5_p50_p95": [
+    7.0,
+    98.1,
+    242.0
+   ]
+  }
+ }
+}
