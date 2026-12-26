@@ -1,0 +1,22 @@
+{
+ "model": "mobilenetv3_large",
+ "version": "mobilenetv3_large-8a8018db",
+ "images": 200,
+ "same_top1": 200,
+ "largest_probability_difference": 2e-06,
+ "ms_onnx": {
+  "median": 6.6,
+  "p95": 10.3
+ },
+ "ms_torch": {
+  "median": 53.2,
+  "p95": 72.9
+ },
+ "ms_heatmap": {
+  "median": 42.2,
+  "p95": 59.2
+ },
+ "cpu": "x86_64",
+ "cpu_count": 16,
+ "note": "single photo, CPU, with preprocessing, without upload and storage"
+}
