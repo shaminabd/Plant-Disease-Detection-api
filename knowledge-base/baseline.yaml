@@ -1,0 +1,687 @@
+# Lookup-table baseline (FR-21): disease -> fixed advice, no language model.
+# Every item points to the passage in sources.yaml that supports it (FR-15).
+# type: cultural | biological | chemical. Chemical items are always shown last, with a warning (FR-19).
+# Kazakh and Russian texts need a native-speaker review (NFR-12).
+
+actions:
+  remove_plants:
+    type: cultural
+    en: Pull out and destroy badly affected plants. Do not compost them.
+    ru: Удалите и уничтожьте сильно поражённые растения. Не кладите их в компост.
+    kk: Қатты зақымдалған өсімдіктерді жұлып алып, жойыңыз. Компостқа салмаңыз.
+  thin_plants:
+    type: cultural
+    en: Thin the plants or remove some branches so that leaves dry faster.
+    ru: Проредите растения или удалите часть ветвей, чтобы листья быстрее сохли.
+    kk: Жапырақтар тез кебуі үшін өсімдіктерді сиретіңіз немесе бұтақтардың бір бөлігін алып тастаңыз.
+  disinfect:
+    type: cultural
+    en: Wash your hands with soap and disinfect tools after touching sick plants.
+    ru: Мойте руки с мылом и дезинфицируйте инструменты после работы с больными растениями.
+    kk: Ауру өсімдіктерге тигеннен кейін қолыңызды сабындап жуып, құралдарды дезинфекциялаңыз.
+  no_cure:
+    type: cultural
+    en: There is no cure for this disease. The aim is to stop it from spreading.
+    ru: Вылечить эту болезнь нельзя. Цель — не дать ей распространиться.
+    kk: Бұл аурудың емі жоқ. Мақсат — оның таралуын тоқтату.
+  ask_service:
+    type: cultural
+    en: Contact the plant protection service to have the tree tested.
+    ru: Обратитесь в службу защиты растений, чтобы проверить дерево.
+    kk: Ағашты тексерту үшін өсімдік қорғау қызметіне хабарласыңыз.
+  water_spray:
+    type: biological
+    en: Spray the undersides of the leaves with water at least once a day.
+    ru: Опрыскивайте нижнюю сторону листьев водой не реже одного раза в день.
+    kk: Жапырақтың астыңғы жағына күніне кемінде бір рет су бүркіңіз.
+  soap_oil:
+    type: chemical
+    en: If water is not enough, use insecticidal soap or oil on the undersides of the leaves.
+    ru: Если воды недостаточно, обработайте нижнюю сторону листьев инсектицидным мылом или маслом.
+    kk: Су жеткіліксіз болса, жапырақтың астын инсектицидті сабынмен немесе маймен өңдеңіз.
+  fungicide_first_signs:
+    type: chemical
+    en: If the weather favours the disease, apply a registered fungicide at the first signs. Follow the label.
+    ru: Если погода благоприятна для болезни, при первых признаках примените зарегистрированный фунгицид по этикетке.
+    kk: Ауа райы ауруға қолайлы болса, алғашқы белгілерде тіркелген фунгицидті затбелгі бойынша қолданыңыз.
+  fungicide_protect:
+    type: chemical
+    en: Protect plants that are still healthy with a registered fungicide before the disease appears on them. Follow the label.
+    ru: Защитите ещё здоровые растения зарегистрированным фунгицидом до появления на них болезни. Соблюдайте этикетку.
+    kk: Әлі сау өсімдіктерді ауру пайда болғанға дейін тіркелген фунгицидпен қорғаңыз. Затбелгіні сақтаңыз.
+  fungicide_registered:
+    type: chemical
+    en: If a treatment is needed, choose a fungicide registered for this crop and follow its label.
+    ru: Если обработка нужна, выберите фунгицид, зарегистрированный для этой культуры, и соблюдайте этикетку.
+    kk: Өңдеу қажет болса, осы дақылға тіркелген фунгицидті таңдап, затбелгісін сақтаңыз.
+  fungicide_not_needed:
+    type: cultural
+    en: The cited guideline says fungicides are usually not needed. Ask a local agronomist before spraying.
+    ru: По источнику фунгициды обычно не нужны. Перед обработкой посоветуйтесь с местным агрономом.
+    kk: Дереккөз бойынша фунгицид әдетте қажет емес. Бүркер алдында жергілікті агрономмен кеңесіңіз.
+  copper_bacterial:
+    type: chemical
+    en: A copper product can protect healthy leaves but does not cure the disease. Follow the label.
+    ru: Медьсодержащий препарат защищает здоровые листья, но не лечит болезнь. Соблюдайте этикетку.
+    kk: Құрамында мыс бар препарат сау жапырақтарды қорғайды, бірақ ауруды емдемейді. Затбелгіні сақтаңыз.
+  copper_high_pressure:
+    type: chemical
+    en: Use a copper spray only when the disease pressure is high. Follow the label.
+    ru: Медьсодержащий препарат применяйте только при сильном развитии болезни. Соблюдайте этикетку.
+    kk: Құрамында мыс бар препаратты ауру қатты дамығанда ғана қолданыңыз. Затбелгіні сақтаңыз.
+  sulfur_scab:
+    type: chemical
+    en: Spray the whole tree at regular intervals from green tip in spring. Sulfur and approved copper products are allowed in organic growing. Follow the label.
+    ru: Опрыскивайте всё дерево через равные промежутки, начиная с фазы зелёного конуса весной. Сера и разрешённые препараты меди допустимы в органическом садоводстве. Соблюдайте этикетку.
+    kk: Көктемде бүршік жасыл ұш шығарғаннан бастап бүкіл ағашты тұрақты аралықпен бүркіңіз. Күкірт пен рұқсат етілген мыс препараттары органикалық бағбандықта қолданылады. Затбелгіні сақтаңыз.
+  clean_seed:
+    type: cultural
+    en: Use healthy seed and transplants from a reliable supplier.
+    ru: Используйте здоровые семена и рассаду от надёжного поставщика.
+    kk: Сенімді жеткізушіден алынған сау тұқым мен көшетті пайдаланыңыз.
+  resistant:
+    type: cultural
+    en: Choose varieties or hybrids that are resistant to this disease.
+    ru: Выбирайте сорта или гибриды, устойчивые к этой болезни.
+    kk: Осы ауруға төзімді сорттарды немесе будандарды таңдаңыз.
+  rotate:
+    type: cultural
+    en: Rotate crops. Do not grow the same crop in the same place year after year.
+    ru: Соблюдайте севооборот. Не выращивайте одну культуру на одном месте год за годом.
+    kk: Ауыспалы егісті сақтаңыз. Бір дақылды бір жерге жыл сайын екпеңіз.
+  no_sprinkler:
+    type: cultural
+    en: Avoid watering over the leaves, because wet leaves help the disease.
+    ru: Не поливайте по листьям, потому что влажные листья способствуют болезни.
+    kk: Жапырақтың үстінен суармаңыз, себебі дымқыл жапырақ аурудың дамуына көмектеседі.
+  volunteers_weeds:
+    type: cultural
+    en: Remove volunteer plants and weeds such as nightshade near the crop.
+    ru: Удаляйте самосевные растения и сорняки, например паслён, рядом с посадками.
+    kk: Егістік маңындағы өздігінен өскен өсімдіктер мен алқа сияқты арамшөптерді жойыңыз.
+  residue:
+    type: cultural
+    en: Remove or plough in crop residue, because the disease survives in it.
+    ru: Убирайте или заделывайте в почву растительные остатки, потому что болезнь сохраняется в них.
+    kk: Өсімдік қалдықтарын жинаңыз немесе топыраққа сіңіріңіз, себебі ауру соларда сақталады.
+  cull_piles:
+    type: cultural
+    en: Remove piles of discarded potatoes and volunteer potato plants.
+    ru: Уберите кучи выбракованного картофеля и самосевные растения картофеля.
+    kk: Жарамсыз картоп үйінділері мен өздігінен өскен картопты жойыңыз.
+  airflow:
+    type: cultural
+    en: Leave enough space between plants so that air moves and leaves dry.
+    ru: Оставляйте между растениями достаточно места, чтобы воздух двигался и листья сохли.
+    kk: Ауа өтіп, жапырақтар кебуі үшін өсімдіктердің арасына жеткілікті орын қалдырыңыз.
+  feed_water:
+    type: cultural
+    en: Keep plants strong with proper fertilisation and irrigation, and check them regularly.
+    ru: Поддерживайте растения правильными удобрениями и поливом и регулярно их осматривайте.
+    kk: Өсімдіктерді дұрыс тыңайтып, суарып, үнемі тексеріп отырыңыз.
+  whitefly_nets:
+    type: biological
+    en: Cover young plants with fine-mesh row covers to keep whiteflies away.
+    ru: Укрывайте молодые растения мелкой сеткой, чтобы защитить их от белокрылки.
+    kk: Жас өсімдіктерді аққанаттан қорғау үшін ұсақ торлы жабынмен жабыңыз.
+  dust_water:
+    type: cultural
+    en: Water regularly and keep dust down. Mites like hot, dusty and dry conditions.
+    ru: Поливайте регулярно и не допускайте пыли. Клещи любят жару, пыль и сухость.
+    kk: Үнемі суарып, шаңды азайтыңыз. Кенелер ыстық, шаңды және құрғақ жағдайды ұнатады.
+  predators:
+    type: biological
+    en: Protect natural enemies of mites and avoid broad-spectrum insecticides.
+    ru: Берегите естественных врагов клещей и избегайте инсектицидов широкого действия.
+    kk: Кененің табиғи жауларын қорғаңыз және әсері кең инсектицидтерден аулақ болыңыз.
+  fallen_leaves:
+    type: cultural
+    en: Help fallen leaves decompose before spring, because the fungus survives winter in them.
+    ru: Добейтесь, чтобы опавшие листья разложились до весны, потому что гриб зимует в них.
+    kk: Түскен жапырақтардың көктемге дейін шіруіне жағдай жасаңыз, себебі саңырауқұлақ соларда қыстайды.
+  psyllids:
+    type: cultural
+    en: Watch for citrus psyllids and keep the trees and their roots healthy.
+    ru: Следите за цитрусовой листоблошкой и поддерживайте здоровье деревьев и корней.
+    kk: Цитрус жапырақ бүргесін бақылап, ағаш пен тамырын сау күйде ұстаңыз.
+  no_treatment_listed:
+    type: cultural
+    en: "The cited source lists no treatment for plants that are already sick. Focus on prevention and ask a local agronomist."
+    ru: "В источнике нет способа вылечить уже больные растения. Главное — профилактика; посоветуйтесь с местным агрономом."
+    kk: "Дереккөзде ауырып қалған өсімдікті емдеу жолы көрсетілмеген. Бастысы — алдын алу; жергілікті агрономмен кеңесіңіз."
+  plough_debris:
+    type: cultural
+    en: "Plough infected plant debris in deeply after harvest."
+    ru: "После уборки глубоко запашите заражённые растительные остатки."
+    kk: "Жиналғаннан кейін ауру өсімдік қалдықтарын топыраққа терең жыртып сіңіріңіз."
+  weeds:
+    type: cultural
+    en: "Remove weeds and volunteer plants in and around the crop."
+    ru: "Удаляйте сорняки и самосевные растения на участке и рядом с ним."
+    kk: "Егістіктегі және оның маңындағы арамшөптер мен өздігінен өскен өсімдіктерді жойыңыз."
+  less_nitrogen:
+    type: cultural
+    en: "Do not give too much nitrogen fertiliser."
+    ru: "Не вносите слишком много азотных удобрений."
+    kk: "Азот тыңайтқышын шамадан тыс бермеңіз."
+  pick_dry:
+    type: cultural
+    en: "Work with the plants and pick fruit only when the leaves are dry."
+    ru: "Собирайте плоды и работайте с растениями, только когда листья сухие."
+    kk: "Жемісті жинау мен күтім жұмыстарын жапырақ құрғақ кезде ғана жасаңыз."
+  row_covers:
+    type: biological
+    en: "Cover young plants with fine row covers to keep insects away."
+    ru: "Укрывайте молодые растения мелкой сеткой или укрывным материалом от насекомых."
+    kk: "Жас өсімдіктерді жәндіктерден қорғау үшін ұсақ торлы жабынмен жабыңыз."
+  check_beetles:
+    type: cultural
+    en: "Look for cucumber beetles two to three times a week early in the season."
+    ru: "В начале сезона осматривайте растения на огуречных жуков два-три раза в неделю."
+    kk: "Маусым басында қияр қоңыздарын аптасына екі-үш рет тексеріңіз."
+  water_evenly:
+    type: cultural
+    en: "Water evenly, neither too much nor too little, and mulch the soil."
+    ru: "Поливайте равномерно, без пересушки и перелива, и мульчируйте почву."
+    kk: "Біркелкі суарыңыз: топырақ кеуіп те, су басып та кетпесін. Топырақты мульчалаңыз."
+  not_infection:
+    type: cultural
+    en: "This is not an infection, so pesticides will not help."
+    ru: "Это не инфекция, поэтому пестициды не помогут."
+    kk: "Бұл жұқпалы ауру емес, сондықтан пестицидтер көмектеспейді."
+  calcium_soil:
+    type: cultural
+    en: "Test the soil and add calcium, for example lime, only if there is too little."
+    ru: "Проверьте почву и добавляйте кальций, например известь, только если его не хватает."
+    kk: "Топырақты тексеріп, кальций жетіспесе ғана қосыңыз, мысалы әк."
+  protect_roots:
+    type: cultural
+    en: "Do not damage the roots when hoeing, and do not over-fertilise."
+    ru: "Не повреждайте корни при рыхлении и не перекармливайте растения."
+    kk: "Қопсытқанда тамырды зақымдамаңыз және тыңайтқышты артық бермеңіз."
+  remove_leaves:
+    type: cultural
+    en: "Remove and destroy the affected leaves."
+    ru: "Удалите и уничтожьте поражённые листья."
+    kk: "Зақымдалған жапырақтарды алып тастап, жойыңыз."
+  aphids:
+    type: cultural
+    en: "Watch for aphids and keep their numbers low, because they spread the virus."
+    ru: "Следите за тлёй и сдерживайте её численность, потому что она переносит вирус."
+    kk: "Өсімдік биттерін бақылап, санын азайтыңыз, себебі олар вирусты таратады."
+  mulch_aphids:
+    type: cultural
+    en: "Lay reflective or straw mulch around young plants: it keeps aphids away."
+    ru: "Положите вокруг молодых растений светоотражающую или соломенную мульчу: она отпугивает тлю."
+    kk: "Жас өсімдіктердің айналасына жарық шағылдыратын немесе сабан мульча төсеңіз: ол өсімдік биттерін үркітеді."
+  drainage:
+    type: cultural
+    en: "Grow the crop on well-drained soil."
+    ru: "Выращивайте культуру на хорошо дренированной почве."
+    kk: "Дақылды суы жақсы өтетін топырақта өсіріңіз."
+  downy_first:
+    type: cultural
+    en: "Control downy mildew first, because this disease often follows it."
+    ru: "Прежде всего защищайте растения от ложной мучнистой росы: эта болезнь часто приходит после неё."
+    kk: "Алдымен жалған ақұнтақ ауруымен күресіңіз, себебі бұл ауру көбіне содан кейін пайда болады."
+  away_from_beans:
+    type: cultural
+    en: "Plant beans away from other bean fields."
+    ru: "Размещайте фасоль подальше от других посевов фасоли."
+    kk: "Үрмебұршақты басқа үрмебұршақ егістерінен алыс орналастырыңыз."
+  smut_galls:
+    type: cultural
+    en: "Cut off the galls before they burst, then bury them or burn them where this is allowed."
+    ru: "Срежьте вздутия, пока они не лопнули, и закопайте их или сожгите, где это разрешено."
+    kk: "Ісіктерді жарылмай тұрып кесіп алып, көміңіз немесе рұқсат етілген жерде өртеңіз."
+  no_injury:
+    type: cultural
+    en: "Do not injure the plants when weeding."
+    ru: "Не повреждайте растения при прополке."
+    kk: "Отау кезінде өсімдіктерді зақымдамаңыз."
+  keep_flooded:
+    type: cultural
+    en: "Keep the rice field flooded without long breaks."
+    ru: "Держите рисовое поле затопленным без длительных перерывов."
+    kk: "Күріш алқабын ұзақ үзіліссіз су астында ұстаңыз."
+  avoid_wet:
+    type: cultural
+    en: "Irrigate so that the crop does not stay wet for a long time."
+    ru: "Поливайте так, чтобы посевы не оставались мокрыми подолгу."
+    kk: "Егін ұзақ уақыт дымқыл күйде қалмайтындай етіп суарыңыз."
+  scab_harvest:
+    type: cultural
+    en: "Harvest the affected field separately and test the grain for mycotoxins before feeding it to animals."
+    ru: "Убирайте поражённое поле отдельно и проверьте зерно на микотоксины, прежде чем давать его животным."
+    kk: "Ауру алқапты бөлек жинап, дәнді малға бермес бұрын микотоксиндерге тексертіңіз."
+  scab_fungicide:
+    type: chemical
+    en: "If the weather favours the disease, apply a registered triazole fungicide at early flowering. Do not use strobilurins. Follow the label."
+    ru: "Если погода благоприятна для болезни, в начале цветения примените зарегистрированный триазольный фунгицид. Не используйте стробилурины. Соблюдайте этикетку."
+    kk: "Ауа райы ауруға қолайлы болса, гүлдеудің басында тіркелген триазол фунгицидін қолданыңыз. Стробилуриндерді қолданбаңыз. Затбелгіні сақтаңыз."
+  flag_leaf:
+    type: chemical
+    en: "If a treatment is needed, apply a registered fungicide early to protect the flag leaf. Follow the label."
+    ru: "Если обработка нужна, заранее примените зарегистрированный фунгицид, чтобы защитить флаговый лист. Соблюдайте этикетку."
+    kk: "Өңдеу қажет болса, жалауша жапырақты қорғау үшін тіркелген фунгицидті алдын ала қолданыңыз. Затбелгіні сақтаңыз."
+  sow_early:
+    type: cultural
+    en: "Sow spring wheat early."
+    ru: "Сейте яровую пшеницу в ранние сроки."
+    kk: "Жаздық бидайды ерте себіңіз."
+  no_own_seed:
+    type: cultural
+    en: "Do not keep seed from this field for sowing."
+    ru: "Не оставляйте зерно с этого поля на семена."
+    kk: "Бұл алқаптың дәнін тұқымға қалдырмаңыз."
+  seed_treatment:
+    type: chemical
+    en: "Treat the seed with a registered fungicide seed treatment before sowing. Follow the label."
+    ru: "Перед посевом обработайте семена зарегистрированным протравителем. Соблюдайте этикетку."
+    kk: "Себер алдында тұқымды тіркелген дәрілегішпен өңдеңіз. Затбелгіні сақтаңыз."
+  mummies:
+    type: cultural
+    en: "Remove dried, mummified fruit, because the disease survives in it."
+    ru: "Удалите засохшие (мумифицированные) плоды, потому что болезнь сохраняется в них."
+    kk: "Ағашта не жерде кеуіп қалған жемістерді алып тастаңыз, себебі ауру соларда сақталады."
+  prune_dead:
+    type: cultural
+    en: "Cut out dead and diseased wood and take it away."
+    ru: "Вырежьте мёртвую и больную древесину и уберите её с участка."
+    kk: "Қураған және ауру бұтақтарды кесіп, бақтан шығарыңыз."
+  strong_tree:
+    type: cultural
+    en: "Keep the trees strong: prune them every year and fertilise in balance."
+    ru: "Поддерживайте силу деревьев: ежегодная обрезка и сбалансированные удобрения."
+    kk: "Ағаштарды мықты күйде ұстаңыз: жыл сайын бұтап, теңгерімді тыңайтыңыз."
+  rust_harmless:
+    type: cultural
+    en: "Spots on the leaves alone can mostly be left without treatment: they rarely harm the tree for long."
+    ru: "Если пятна только на листьях, лечить обычно не нужно: дереву они редко вредят надолго."
+    kk: "Дақ тек жапырақта болса, әдетте өңдеу қажет емес: ол ағашқа ұзақ зиян келтірмейді."
+  no_junipers:
+    type: cultural
+    en: "Do not grow junipers close to apple trees."
+    ru: "Не сажайте можжевельник рядом с яблонями."
+    kk: "Алма ағаштарының жанына арша отырғызбаңыз."
+  replace_tree:
+    type: cultural
+    en: "Remove the infected tree and replace it with a healthy one."
+    ru: "Удалите заражённое дерево и посадите вместо него здоровое."
+    kk: "Ауру ағашты алып тастап, орнына сауын отырғызыңыз."
+  clean_trees:
+    type: cultural
+    en: "Buy healthy planting material from a reliable nursery."
+    ru: "Покупайте здоровый посадочный материал в надёжном питомнике."
+    kk: "Сау отырғызу материалын сенімді тәлімбақтан алыңыз."
+  petal_fall:
+    type: chemical
+    en: "If the disease returns every year, spray a registered fungicide soon after petal fall. Follow the label."
+    ru: "Если болезнь повторяется каждый год, опрыскайте зарегистрированным фунгицидом вскоре после опадения лепестков. Соблюдайте этикетку."
+    kk: "Ауру жыл сайын қайталанса, күлте жапырақтар түскеннен кейін көп ұзамай тіркелген фунгицидпен бүркіңіз. Затбелгіні сақтаңыз."
+  check_shoots:
+    type: cultural
+    en: "Check the shoots inside the crown regularly."
+    ru: "Регулярно осматривайте побеги внутри кроны."
+    kk: "Ағаш бөрікбасының ішіндегі өркендерді үнемі тексеріңіз."
+  rake_leaves:
+    type: cultural
+    en: "Collect and destroy fallen leaves in late autumn, because the fungus survives winter in them."
+    ru: "Поздней осенью соберите и уничтожьте опавшие листья, потому что гриб зимует в них."
+    kk: "Күздің соңында түскен жапырақтарды жинап, жойыңыз, себебі саңырауқұлақ соларда қыстайды."
+  sunny_airy:
+    type: cultural
+    en: "Plant in a sunny place where air moves freely."
+    ru: "Сажайте на солнечном месте, где свободно движется воздух."
+    kk: "Күн түсетін, ауа еркін қозғалатын жерге отырғызыңыз."
+  open_crown:
+    type: cultural
+    en: "Prune the plant so that air passes through and the leaves dry faster."
+    ru: "Обрезайте растение так, чтобы воздух проходил внутрь и листья быстрее сохли."
+    kk: "Ауа өтіп, жапырақ тез кебуі үшін өсімдікті бұтап отырыңыз."
+  fruit_preharvest:
+    type: chemical
+    en: "If needed, protect undamaged fruit with a registered fungicide in the last weeks before harvest. Keep the waiting period on the label."
+    ru: "При необходимости защитите неповреждённые плоды зарегистрированным фунгицидом в последние недели перед сбором. Соблюдайте срок ожидания на этикетке."
+    kk: "Қажет болса, жинауға дейінгі соңғы апталарда зақымдалмаған жемістерді тіркелген фунгицидпен қорғаңыз. Затбелгідегі күту мерзімін сақтаңыз."
+  fruit_insects:
+    type: cultural
+    en: "Control insects that damage the fruit."
+    ru: "Боритесь с насекомыми, которые повреждают плоды."
+    kk: "Жемісті зақымдайтын жәндіктермен күресіңіз."
+  curl_wait:
+    type: cultural
+    en: "Do not spray now: once the leaves are curled, spraying does not help. Treat the tree after leaf fall."
+    ru: "Не опрыскивайте сейчас: когда листья уже скручены, это не помогает. Обработайте дерево после листопада."
+    kk: "Қазір бүрікпеңіз: жапырақ бұралып қалған соң бұл көмектеспейді. Ағашты жапырақ түскеннен кейін өңдеңіз."
+  curl_dormant:
+    type: chemical
+    en: "Spray the tree every year after leaf fall and before the buds open, for example with a copper product. Follow the label."
+    ru: "Каждый год опрыскивайте дерево после листопада и до распускания почек, например медьсодержащим препаратом. Соблюдайте этикетку."
+    kk: "Ағашты жыл сайын жапырақ түскеннен кейін, бүршік ашылғанға дейін бүркіңіз, мысалы құрамында мыс бар препаратпен. Затбелгіні сақтаңыз."
+  cut_infected:
+    type: cultural
+    en: "Cut off the infected parts and destroy them. Do not compost them."
+    ru: "Срежьте заражённые части и уничтожьте их. Не кладите их в компост."
+    kk: "Ауру бөліктерді кесіп, жойыңыз. Компостқа салмаңыз."
+  pocket_cut:
+    type: cultural
+    en: "Cut out infected branches and deformed fruit before a white bloom appears on them."
+    ru: "Вырежьте заражённые ветви и уродливые плоды, пока на них не появился белый налёт."
+    kk: "Ауру бұтақтар мен пішіні бұзылған жемістерді ақ өңез пайда болмай тұрып кесіп тастаңыз."
+  pocket_yearly:
+    type: cultural
+    en: "Remove deformed fruit and infected branches every year. This lowers the risk but does not remove it fully."
+    ru: "Каждый год удаляйте уродливые плоды и заражённые ветви. Риск станет ниже, но не исчезнет полностью."
+    kk: "Пішіні бұзылған жемістер мен ауру бұтақтарды жыл сайын алып тастаңыз. Қауіп азаяды, бірақ толық жойылмайды."
+  bloom_fungicide:
+    type: chemical
+    en: "Spray a registered fungicide from early bloom until three to four weeks after bloom. Follow the label."
+    ru: "Опрыскивайте зарегистрированным фунгицидом с начала цветения до трёх-четырёх недель после него. Соблюдайте этикетку."
+    kk: "Гүлдеу басталғаннан бастап ол аяқталған соң үш-төрт аптаға дейін тіркелген фунгицидпен бүркіңіз. Затбелгіні сақтаңыз."
+  esca_wood:
+    type: cultural
+    en: "Fungicides cannot remove this disease from the wood."
+    ru: "Фунгициды не могут убрать эту болезнь из древесины."
+    kk: "Фунгицидтер бұл ауруды сүректен жоя алмайды."
+  esca_cut:
+    type: cultural
+    en: "In dry summer weather cut the diseased parts off down to healthy wood and destroy them."
+    ru: "В сухую летнюю погоду срежьте больные части до здоровой древесины и уничтожьте их."
+    kk: "Жазғы құрғақ ауа райында ауру бөліктерді сау сүрекке дейін кесіп, жойыңыз."
+  late_pruning:
+    type: cultural
+    en: "Prune as late as possible in the dormant season and cover the cuts with a wound sealant."
+    ru: "Обрезайте как можно позже в период покоя и закрывайте срезы защитной замазкой."
+    kk: "Тыныштық кезеңінде мүмкіндігінше кеш бұтап, кесілген жерлерді қорғаныш жақпамен жабыңыз."
+  minor_spots:
+    type: cultural
+    en: "These leaf spots rarely reduce the harvest, so a separate treatment is seldom needed."
+    ru: "Такая пятнистость редко снижает урожай, поэтому отдельная обработка нужна редко."
+    kk: "Мұндай дақтар өнімді сирек азайтады, сондықтан бөлек өңдеу сирек қажет."
+  remove_vines:
+    type: cultural
+    en: "Confirm the virus with a laboratory test and remove infected vines while there are only a few."
+    ru: "Подтвердите вирус лабораторным анализом и удалите заражённые кусты, пока их мало."
+    kk: "Вирусты зертханалық талдаумен растап, ауру түптерді саны аз кезде алып тастаңыз."
+  mealybugs:
+    type: cultural
+    en: "Watch for mealybugs and scale insects and control them, because they spread the virus."
+    ru: "Следите за мучнистыми червецами и щитовками и боритесь с ними: они переносят вирус."
+    kk: "Ұнтақты сымырлар мен қалқаншалы сымырларды бақылап, олармен күресіңіз, себебі олар вирусты таратады."
+  wash_plants:
+    type: cultural
+    en: "Wash soil off the plants before planting and keep tools clean."
+    ru: "Перед посадкой смойте землю с рассады и держите инструменты чистыми."
+    kk: "Отырғызар алдында көшеттің топырағын жуып, құралдарды таза ұстаңыз."
+  renew_plants:
+    type: cultural
+    en: "Renew the plants often, because the disease builds up in old beds."
+    ru: "Чаще обновляйте посадки: на старых грядках болезнь накапливается."
+    kk: "Көшеттерді жиі жаңартыңыз, себебі ескі жүйектерде ауру жиналады."
+  hemlocks:
+    type: cultural
+    en: "Remove hemlock trees (Tsuga) near the planting, because they carry the fungus."
+    ru: "Уберите растущие рядом тсуги (хвойные деревья рода Tsuga): на них живёт этот гриб."
+    kk: "Маңайдағы тсуга ағаштарын (Tsuga, қылқан жапырақты) алып тастаңыз, себебі саңырауқұлақ соларда тіршілік етеді."
+  remove_tree_heavy:
+    type: cultural
+    en: "Remove a tree that is heavily infected."
+    ru: "Сильно заражённое дерево лучше удалить."
+    kk: "Қатты ауырған ағашты алып тастаған жөн."
+  copper_fruit:
+    type: chemical
+    en: "A copper product protects healthy fruit only for a short time and does not cure the disease. Follow the label."
+    ru: "Медьсодержащий препарат защищает здоровые плоды лишь ненадолго и не лечит болезнь. Соблюдайте этикетку."
+    kk: "Құрамында мыс бар препарат сау жемістерді қысқа уақытқа ғана қорғайды, ауруды емдемейді. Затбелгіні сақтаңыз."
+  disinfect_tools:
+    type: cultural
+    en: "Disinfect tools, hands and clothing after working with sick trees."
+    ru: "Дезинфицируйте инструменты, руки и одежду после работы с больными деревьями."
+    kk: "Ауру ағаштармен жұмыс істегеннен кейін құралды, қолды және киімді дезинфекциялаңыз."
+  copper_first:
+    type: chemical
+    en: "If cool rainy weather is expected, apply a registered copper product at the first signs. Follow the label."
+    ru: "Если ожидается прохладная дождливая погода, при первых признаках примените зарегистрированный медьсодержащий препарат. Соблюдайте этикетку."
+    kk: "Салқын әрі жаңбырлы ауа райы күтілсе, алғашқы белгілерде құрамында мыс бар тіркелген препаратты қолданыңыз. Затбелгіні сақтаңыз."
+  remove_plants_near:
+    type: cultural
+    en: "In a greenhouse remove the sick plants and those next to them, then disinfect the equipment."
+    ru: "В теплице удалите больные растения и соседние с ними, затем продезинфицируйте инвентарь."
+    kk: "Жылыжайда ауру өсімдіктерді және олардың жанындағыларды алып тастап, құрал-жабдықты дезинфекциялаңыз."
+  remove_lower:
+    type: cultural
+    en: "Remove the lower leaves after the fruit trusses above them are picked."
+    ru: "Удаляйте нижние листья после сбора плодов с нижних кистей."
+    kk: "Төменгі шоқтардың жемісі жиналғаннан кейін астыңғы жапырақтарды алып тастаңыз."
+  fungicide_first_signs_simple:
+    type: chemical
+    en: "Start a registered fungicide when the spots appear. Stop 3 to 4 weeks before the last harvest and follow the label."
+    ru: "Начните обработку зарегистрированным фунгицидом, когда появятся пятна. Прекратите за 3–4 недели до последнего сбора и соблюдайте этикетку."
+    kk: "Дақтар пайда болғанда тіркелген фунгицидпен өңдей бастаңыз. Соңғы жинауға 3–4 апта қалғанда тоқтатып, затбелгіні сақтаңыз."
+  weeds_volunteer:
+    type: cultural
+    en: "Destroy volunteer plants of the same crop after harvest."
+    ru: "После уборки уничтожайте самосевные растения той же культуры."
+    kk: "Жиналғаннан кейін сол дақылдың өздігінен өскен өсімдіктерін жойыңыз."
+  less_nitrogen_any:
+    type: cultural
+    en: "Avoid too much fertiliser and too much irrigation."
+    ru: "Не допускайте избытка удобрений и полива."
+    kk: "Тыңайтқыш пен суды шамадан тыс бермеңіз."
+  prune_swollen:
+    type: cultural
+    en: "Cut swollen branches off well below the swelling and disinfect the tool between cuts."
+    ru: "Срежьте вздутые ветви заметно ниже утолщения и дезинфицируйте инструмент между срезами."
+    kk: "Ісінген бұтақтарды ісіктен едәуір төмен кесіп, әр кескен сайын құралды дезинфекциялаңыз."
+  mummies_harvest:
+    type: cultural
+    en: "Soon after harvest remove all fruit left on the tree, before it dries."
+    ru: "Вскоре после сбора урожая снимите все оставшиеся на дереве плоды, пока они не засохли."
+    kk: "Өнім жиналғаннан кейін көп ұзамай ағашта қалған жемістердің бәрін кеуіп кетпей тұрып алып тастаңыз."
+  prune_twigs:
+    type: cultural
+    en: "Remove blighted twigs and the fruit dropped during thinning."
+    ru: "Удаляйте поражённые побеги и плоды, сброшенные при прореживании."
+    kk: "Зақымдалған өркендерді және сирету кезінде түсірілген жемістерді жинап тастаңыз."
+  remove_berries:
+    type: cultural
+    en: "Remove affected berries and leaves as soon as you see them."
+    ru: "Удаляйте поражённые ягоды и листья, как только заметите их."
+    kk: "Зақымдалған жидектер мен жапырақтарды байқаған бойда алып тастаңыз."
+  virus_no_spray:
+    type: cultural
+    en: "There is no cure for infected plants, and insecticides usually do not stop this virus."
+    ru: "Вылечить заражённые растения нельзя, а инсектициды обычно не останавливают этот вирус."
+    kk: "Ауырған өсімдіктерді емдеу мүмкін емес, ал инсектицидтер бұл вирусты әдетте тоқтата алмайды."
+
+advice:
+  Tomato___Bacterial_spot:
+    treatment: {copper_bacterial: tbs-2}
+    prevention: {clean_seed: tbs-3, no_sprinkler: tbs-3, rotate: tbs-3}
+  Tomato___Early_blight:
+    treatment: {fungicide_first_signs: teb-2}
+    prevention: {volunteers_weeds: teb-3, rotate: teb-3}
+  Tomato___Late_blight:
+    treatment: {remove_plants: wlb-1, fungicide_protect: wlb-2}
+    prevention: {volunteers_weeds: tlb-3, clean_seed: tlb-3, no_sprinkler: tlb-3, resistant: tlb-3}
+  Tomato___Tomato_Yellow_Leaf_Curl_Virus:
+    treatment: {remove_plants: tyl-2}
+    prevention: {resistant: tyl-3, clean_seed: tyl-3, whitefly_nets: tyl-3}
+  Tomato___Septoria_leaf_spot:
+    treatment: {thin_plants: tsl-2, fungicide_protect: tsl-2}
+    prevention: {rotate: tsl-3, resistant: tsl-3, airflow: tsl-3}
+  Tomato___Tomato_mosaic_virus:
+    treatment: {no_cure: tmv-2, remove_plants: tmv-2, disinfect: tmv-2}
+    prevention: {clean_seed: tmv-3, disinfect: tmv-3}
+  Tomato___Spider_mites Two-spotted_spider_mite:
+    treatment: {water_spray: tsm-2, soap_oil: tsm-2}
+    prevention: {dust_water: tsm-3, predators: tsm-3}
+  Potato___Early_blight:
+    treatment: {fungicide_first_signs: peb-2}
+    prevention: {feed_water: peb-3}
+  Potato___Late_blight:
+    treatment: {fungicide_first_signs: plb-2}
+    prevention: {cull_piles: plb-3, airflow: plb-3, no_sprinkler: plb-3}
+  Apple___Apple_scab:
+    treatment: {sulfur_scab: asc-2}
+    prevention: {fallen_leaves: asc-3}
+  Corn_(maize)___Common_rust_:
+    treatment: {fungicide_not_needed: ccr-2}
+    prevention: {resistant: ccr-3}
+  Corn_(maize)___Northern_Leaf_Blight:
+    treatment: {fungicide_registered: cnb-2}
+    prevention: {resistant: cnb-3, rotate: cnb-3, residue: cnb-3}
+  Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:
+    treatment: {fungicide_registered: cgl-2}
+    prevention: {rotate: cgl-3, residue: cgl-3, resistant: cgl-3}
+  Pepper,_bell___Bacterial_spot:
+    treatment: {copper_high_pressure: bbs-2}
+    prevention: {clean_seed: bbs-3, rotate: bbs-3, no_sprinkler: bbs-3}
+  Orange___Haunglongbing_(Citrus_greening):
+    treatment: {no_cure: hlb-2, ask_service: hlb-2}
+    prevention: {psyllids: hlb-3}
+  Cucumber___Powdery_mildew:
+    treatment: {fungicide_first_signs: cpm-2}
+    prevention: {resistant: cpm-3, weeds: cpm-3, airflow: wpm-3, residue: wpm-3}
+  Squash___Powdery_mildew:
+    treatment: {fungicide_first_signs: qpm-2}
+    prevention: {resistant: qpm-3, weeds: qpm-3}
+  Cucumber___Angular_leaf_spot:
+    treatment: {copper_first: cal-2}
+    prevention: {clean_seed: cal-3, resistant: cal-3, rotate: cal-3, no_sprinkler: cal-3, pick_dry: cal-3}
+  Cucumber___Bacterial_wilt:
+    treatment: {no_cure: cbw-2, remove_plants: cbw-2}
+    prevention: {row_covers: cbw-3, check_beetles: cbw-3}
+  Pepper,_bell___Blossom_end_rot:
+    treatment: {water_evenly: ber-2, not_infection: beu-2}
+    prevention: {protect_roots: ber-3, calcium_soil: ber-3}
+  Tomato___Leaf_Mold:
+    treatment: {remove_plants_near: tlm-2, fungicide_registered: tlm-2}
+    prevention: {resistant: tlm-3, clean_seed: tlm-3, rotate: tlm-3}
+  Tomato___Target_Spot:
+    treatment: {remove_lower: tts-2, fungicide_first_signs_simple: tts-2}
+    prevention: {clean_seed: tts-3, rotate: tts-3, residue: tts-3, weeds: tts-3}
+  Eggplant___Cercospora_leaf_spot:
+    treatment: {remove_leaves: ecl-2, fungicide_registered: ecl-2}
+    prevention: {clean_seed: ecl-3, no_sprinkler: ecl-3, airflow: ecl-3, residue: ecl-3}
+  Cabbage___Alternaria_leaf_spot:
+    treatment: {fungicide_registered: bal-2}
+    prevention: {clean_seed: bal-3, rotate: bal-3, residue: bal-3, weeds: bal-3}
+  Cabbage___Black_rot:
+    treatment: {no_treatment_listed: bbr-2, plough_debris: bbr-2}
+    prevention: {clean_seed: bbr-3, rotate: bbr-3, weeds: bbr-3, no_sprinkler: bbr-3}
+  Lettuce___Downy_mildew:
+    treatment: {fungicide_protect: ldm-2}
+    prevention: {resistant: ldm-3, no_sprinkler: ldm-3}
+  Lettuce___Mosaic_virus:
+    treatment: {no_treatment_listed: lmv-2, plough_debris: lmv-2}
+    prevention: {clean_seed: lmv-3, weeds: lmv-3, aphids: lmv-3, resistant: lmv-3}
+  Garlic___Rust:
+    treatment: {fungicide_first_signs: gru-2}
+    prevention: {rotate: gru-3, weeds_volunteer: gru-3, drainage: gru-3}
+  Garlic___Leaf_blight:
+    treatment: {fungicide_registered: glb-2}
+    prevention: {downy_first: glb-3}
+  Bean___Halo_blight:
+    treatment: {no_treatment_listed: bhb-2, plough_debris: bhb-2}
+    prevention: {clean_seed: bhb-3, rotate: bhb-3, no_sprinkler: bhb-3}
+  Bean___Mosaic_virus:
+    treatment: {no_treatment_listed: bcm-2}
+    prevention: {clean_seed: bcm-3, resistant: bcm-3, away_from_beans: bcm-3}
+  Bean___Rust:
+    treatment: {fungicide_registered: bru-2}
+    prevention: {resistant: bru-3, rotate: bru-3, residue: bru-3}
+  Soybean___Frogeye_leaf_spot:
+    treatment: {fungicide_registered: sfe-2}
+    prevention: {resistant: sfe-3, rotate: sfe-3, residue: sfe-3}
+  Corn_(maize)___Smut:
+    treatment: {smut_galls: csm-2}
+    prevention: {resistant: csm-3, no_injury: csm-3, less_nitrogen: csm-3, rotate: csm-3}
+  Rice___Blast:
+    treatment: {fungicide_registered: rbl-2}
+    prevention: {clean_seed: rbl-3, resistant: rbl-3, keep_flooded: rbl-3, less_nitrogen: rbl-3}
+  Rice___Sheath_blight:
+    treatment: {fungicide_registered: rsb-2}
+    prevention: {airflow: rsb-3, less_nitrogen: rsb-3}
+  Wheat___Bacterial_leaf_streak:
+    treatment: {no_treatment_listed: wbs-2}
+    prevention: {clean_seed: wbs-3, avoid_wet: wbs-3}
+  Wheat___Head_scab:
+    treatment: {scab_harvest: wfh-2, scab_fungicide: wfh-2}
+    prevention: {resistant: wfh-3, clean_seed: wfh-3, rotate: wfh-3, residue: wfh-3}
+  Wheat___Leaf_rust:
+    treatment: {flag_leaf: wlr-2}
+    prevention: {resistant: wlr-3}
+  Wheat___Stem_rust:
+    treatment: {flag_leaf: wsr-2}
+    prevention: {resistant: wsr-3, sow_early: wsr-3, weeds_volunteer: wsr-3}
+  Wheat___Stripe_rust:
+    treatment: {flag_leaf: wyr-2}
+    prevention: {resistant: wyr-3, less_nitrogen_any: wyr-3, weeds_volunteer: wyr-3}
+  Wheat___Septoria_blotch:
+    treatment: {fungicide_registered: wse-2}
+    prevention: {resistant: wse-3, rotate: wse-3, residue: wse-3}
+  Wheat___Powdery_mildew:
+    treatment: {fungicide_registered: wpo-2}
+    prevention: {resistant: wpo-3, rotate: wpo-3, residue: wpo-3, weeds: wpo-3}
+  Wheat___Loose_smut:
+    treatment: {no_own_seed: wlo-2}
+    prevention: {clean_seed: wlo-3, seed_treatment: wlo-3}
+  Apple___Black_rot:
+    treatment: {mummies: abr-2, prune_dead: abr-2, fungicide_registered: abr-2}
+    prevention: {strong_tree: abr-3}
+  Apple___Cedar_apple_rust:
+    treatment: {rust_harmless: acr-2, prune_swollen: acr-2}
+    prevention: {no_junipers: acr-3}
+  Apple___Mosaic_virus:
+    treatment: {no_cure: amv-2, replace_tree: amv-2}
+    prevention: {clean_trees: amv-3}
+  Cherry_(including_sour)___Powdery_mildew:
+    treatment: {fungicide_registered: hpm-2}
+    prevention: {check_shoots: hpm-3, petal_fall: hpm-3}
+  Cherry_(including_sour)___Leaf_spot:
+    treatment: {fungicide_registered: hls-2}
+    prevention: {rake_leaves: hls-3, sunny_airy: hls-3, open_crown: hls-3}
+  Peach___Brown_rot:
+    treatment: {mummies_harvest: pbb-2, fruit_preharvest: pbf-2}
+    prevention: {prune_twigs: pbf-3, less_nitrogen: pbf-3, fruit_insects: pbf-3}
+  Peach___Leaf_curl:
+    treatment: {curl_wait: plc-2}
+    prevention: {resistant: plc-3, curl_dormant: plc-3}
+  Peach___Bacterial_spot:
+    treatment: {open_crown: pbs-2}
+    prevention: {resistant: pbs-3, sunny_airy: pbs-3}
+  Plum___Pocket_disease:
+    treatment: {pocket_cut: ppo-2}
+    prevention: {pocket_yearly: ppo-3}
+  Grape___Black_rot:
+    treatment: {remove_berries: gbr-2, bloom_fungicide: gbr-2}
+    prevention: {mummies: gbr-3, prune_dead: gbr-3, sunny_airy: gbr-3}
+  Grape___Downy_mildew:
+    treatment: {fungicide_protect: gdm-2}
+    prevention: {drainage: gdm-3, avoid_wet: gdm-3}
+  Grape___Esca_(Black_Measles):
+    treatment: {esca_wood: ges-2, esca_cut: get-2}
+    prevention: {late_pruning: get-3}
+  Grape___Leaf_blight_(Isariopsis_Leaf_Spot):
+    treatment: {minor_spots: gis-2}
+    prevention: {open_crown: gis-3, weeds: gis-3}
+  Grape___Leafroll:
+    treatment: {remove_vines: glr-2}
+    prevention: {clean_trees: glr-3, mealybugs: glr-3}
+  Strawberry___Anthracnose:
+    treatment: {fungicide_registered: san-2}
+    prevention: {rotate: san-3, wash_plants: san-3, renew_plants: san-3}
+  Strawberry___Leaf_scorch:
+    treatment: {remove_leaves: sls-2, fungicide_registered: sls-2}
+    prevention: {sunny_airy: sls-3, airflow: sls-3, no_sprinkler: sls-3, less_nitrogen: sls-3}
+  Blueberry___Rust:
+    treatment: {fungicide_not_needed: bbl-2}
+    prevention: {resistant: bbl-3, hemlocks: bbl-3}
+  Orange___Canker:
+    treatment: {no_cure: occ-2, cut_infected: occ-2, remove_tree_heavy: occ-2, copper_fruit: occ-2}
+    prevention: {clean_trees: occ-3, disinfect_tools: occ-3}
+  Squash___Yellow_mosaic_virus:
+    treatment: {virus_no_spray: zye-2}
+    prevention: {resistant: zye-3, mulch_aphids: zye-3, row_covers: zye-3, weeds: zye-3}
