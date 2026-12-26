@@ -1,0 +1,1094 @@
+{
+ "Apple___Apple_scab": {
+  "crop": {
+   "kk": "Алма",
+   "ru": "Яблоня",
+   "en": "Apple"
+  },
+  "disease": {
+   "kk": "Таз қотыр (парша)",
+   "ru": "Парша",
+   "en": "Apple scab"
+  },
+  "healthy": false
+ },
+ "Apple___Black_rot": {
+  "crop": {
+   "kk": "Алма",
+   "ru": "Яблоня",
+   "en": "Apple"
+  },
+  "disease": {
+   "kk": "Қара шірік",
+   "ru": "Чёрная гниль",
+   "en": "Black rot"
+  },
+  "healthy": false
+ },
+ "Apple___Cedar_apple_rust": {
+  "crop": {
+   "kk": "Алма",
+   "ru": "Яблоня",
+   "en": "Apple"
+  },
+  "disease": {
+   "kk": "Тат",
+   "ru": "Ржавчина",
+   "en": "Cedar apple rust"
+  },
+  "healthy": false
+ },
+ "Apple___Mosaic_virus": {
+  "crop": {
+   "kk": "Алма",
+   "ru": "Яблоня",
+   "en": "Apple"
+  },
+  "disease": {
+   "kk": "Мозаика вирусы",
+   "ru": "Вирус мозаики",
+   "en": "Mosaic virus"
+  },
+  "healthy": false
+ },
+ "Apple___healthy": {
+  "crop": {
+   "kk": "Алма",
+   "ru": "Яблоня",
+   "en": "Apple"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Bean___Halo_blight": {
+  "crop": {
+   "kk": "Үрмебұршақ",
+   "ru": "Фасоль",
+   "en": "Bean"
+  },
+  "disease": {
+   "kk": "Ореолды бактериоз",
+   "ru": "Ореольный бактериоз",
+   "en": "Halo blight"
+  },
+  "healthy": false
+ },
+ "Bean___Mosaic_virus": {
+  "crop": {
+   "kk": "Үрмебұршақ",
+   "ru": "Фасоль",
+   "en": "Bean"
+  },
+  "disease": {
+   "kk": "Мозаика вирусы",
+   "ru": "Вирус мозаики",
+   "en": "Mosaic virus"
+  },
+  "healthy": false
+ },
+ "Bean___Rust": {
+  "crop": {
+   "kk": "Үрмебұршақ",
+   "ru": "Фасоль",
+   "en": "Bean"
+  },
+  "disease": {
+   "kk": "Тат",
+   "ru": "Ржавчина",
+   "en": "Rust"
+  },
+  "healthy": false
+ },
+ "Bean___healthy": {
+  "crop": {
+   "kk": "Үрмебұршақ",
+   "ru": "Фасоль",
+   "en": "Bean"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Blueberry___Rust": {
+  "crop": {
+   "kk": "Көкжидек",
+   "ru": "Голубика",
+   "en": "Blueberry"
+  },
+  "disease": {
+   "kk": "Тат",
+   "ru": "Ржавчина",
+   "en": "Rust"
+  },
+  "healthy": false
+ },
+ "Blueberry___healthy": {
+  "crop": {
+   "kk": "Көкжидек",
+   "ru": "Голубика",
+   "en": "Blueberry"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Cabbage___Alternaria_leaf_spot": {
+  "crop": {
+   "kk": "Қырыққабат",
+   "ru": "Капуста",
+   "en": "Cabbage"
+  },
+  "disease": {
+   "kk": "Альтернариоз",
+   "ru": "Альтернариоз",
+   "en": "Alternaria leaf spot"
+  },
+  "healthy": false
+ },
+ "Cabbage___Black_rot": {
+  "crop": {
+   "kk": "Қырыққабат",
+   "ru": "Капуста",
+   "en": "Cabbage"
+  },
+  "disease": {
+   "kk": "Қара шірік (тамырлы бактериоз)",
+   "ru": "Чёрная гниль (сосудистый бактериоз)",
+   "en": "Black rot"
+  },
+  "healthy": false
+ },
+ "Cabbage___healthy": {
+  "crop": {
+   "kk": "Қырыққабат",
+   "ru": "Капуста",
+   "en": "Cabbage"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Cherry_(including_sour)___Leaf_spot": {
+  "crop": {
+   "kk": "Шие",
+   "ru": "Вишня",
+   "en": "Cherry"
+  },
+  "disease": {
+   "kk": "Коккомикоз",
+   "ru": "Коккомикоз",
+   "en": "Cherry leaf spot"
+  },
+  "healthy": false
+ },
+ "Cherry_(including_sour)___Powdery_mildew": {
+  "crop": {
+   "kk": "Шие",
+   "ru": "Вишня",
+   "en": "Cherry"
+  },
+  "disease": {
+   "kk": "Ақұнтақ",
+   "ru": "Мучнистая роса",
+   "en": "Powdery mildew"
+  },
+  "healthy": false
+ },
+ "Cherry_(including_sour)___healthy": {
+  "crop": {
+   "kk": "Шие",
+   "ru": "Вишня",
+   "en": "Cherry"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+  "crop": {
+   "kk": "Жүгері",
+   "ru": "Кукуруза",
+   "en": "Corn"
+  },
+  "disease": {
+   "kk": "Сұр дақ (церкоспороз)",
+   "ru": "Серая пятнистость (церкоспороз)",
+   "en": "Gray leaf spot"
+  },
+  "healthy": false
+ },
+ "Corn_(maize)___Common_rust_": {
+  "crop": {
+   "kk": "Жүгері",
+   "ru": "Кукуруза",
+   "en": "Corn"
+  },
+  "disease": {
+   "kk": "Кәдімгі тат",
+   "ru": "Обыкновенная ржавчина",
+   "en": "Common rust"
+  },
+  "healthy": false
+ },
+ "Corn_(maize)___Northern_Leaf_Blight": {
+  "crop": {
+   "kk": "Жүгері",
+   "ru": "Кукуруза",
+   "en": "Corn"
+  },
+  "disease": {
+   "kk": "Гельминтоспориоз",
+   "ru": "Северный гельминтоспориоз",
+   "en": "Northern leaf blight"
+  },
+  "healthy": false
+ },
+ "Corn_(maize)___Smut": {
+  "crop": {
+   "kk": "Жүгері",
+   "ru": "Кукуруза",
+   "en": "Corn"
+  },
+  "disease": {
+   "kk": "Көпіршікті қаракүйе",
+   "ru": "Пузырчатая головня",
+   "en": "Common smut"
+  },
+  "healthy": false
+ },
+ "Corn_(maize)___healthy": {
+  "crop": {
+   "kk": "Жүгері",
+   "ru": "Кукуруза",
+   "en": "Corn"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Cucumber___Angular_leaf_spot": {
+  "crop": {
+   "kk": "Қияр",
+   "ru": "Огурец",
+   "en": "Cucumber"
+  },
+  "disease": {
+   "kk": "Бұрышты дақ (бактериоз)",
+   "ru": "Угловатая пятнистость (бактериоз)",
+   "en": "Angular leaf spot"
+  },
+  "healthy": false
+ },
+ "Cucumber___Bacterial_wilt": {
+  "crop": {
+   "kk": "Қияр",
+   "ru": "Огурец",
+   "en": "Cucumber"
+  },
+  "disease": {
+   "kk": "Бактериялық солу",
+   "ru": "Бактериальное увядание",
+   "en": "Bacterial wilt"
+  },
+  "healthy": false
+ },
+ "Cucumber___Powdery_mildew": {
+  "crop": {
+   "kk": "Қияр",
+   "ru": "Огурец",
+   "en": "Cucumber"
+  },
+  "disease": {
+   "kk": "Ақұнтақ",
+   "ru": "Мучнистая роса",
+   "en": "Powdery mildew"
+  },
+  "healthy": false
+ },
+ "Cucumber___healthy": {
+  "crop": {
+   "kk": "Қияр",
+   "ru": "Огурец",
+   "en": "Cucumber"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Eggplant___Cercospora_leaf_spot": {
+  "crop": {
+   "kk": "Баклажан",
+   "ru": "Баклажан",
+   "en": "Eggplant"
+  },
+  "disease": {
+   "kk": "Церкоспороз",
+   "ru": "Церкоспороз",
+   "en": "Cercospora leaf spot"
+  },
+  "healthy": false
+ },
+ "Eggplant___healthy": {
+  "crop": {
+   "kk": "Баклажан",
+   "ru": "Баклажан",
+   "en": "Eggplant"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Garlic___Leaf_blight": {
+  "crop": {
+   "kk": "Сарымсақ",
+   "ru": "Чеснок",
+   "en": "Garlic"
+  },
+  "disease": {
+   "kk": "Жапырақ күйігі (стемфилиоз)",
+   "ru": "Стемфилиоз (ожог листьев)",
+   "en": "Leaf blight"
+  },
+  "healthy": false
+ },
+ "Garlic___Rust": {
+  "crop": {
+   "kk": "Сарымсақ",
+   "ru": "Чеснок",
+   "en": "Garlic"
+  },
+  "disease": {
+   "kk": "Тат",
+   "ru": "Ржавчина",
+   "en": "Rust"
+  },
+  "healthy": false
+ },
+ "Garlic___healthy": {
+  "crop": {
+   "kk": "Сарымсақ",
+   "ru": "Чеснок",
+   "en": "Garlic"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Grape___Black_rot": {
+  "crop": {
+   "kk": "Жүзім",
+   "ru": "Виноград",
+   "en": "Grape"
+  },
+  "disease": {
+   "kk": "Қара шірік",
+   "ru": "Чёрная гниль",
+   "en": "Black rot"
+  },
+  "healthy": false
+ },
+ "Grape___Downy_mildew": {
+  "crop": {
+   "kk": "Жүзім",
+   "ru": "Виноград",
+   "en": "Grape"
+  },
+  "disease": {
+   "kk": "Милдью (жалған ақұнтақ)",
+   "ru": "Милдью (ложная мучнистая роса)",
+   "en": "Downy mildew"
+  },
+  "healthy": false
+ },
+ "Grape___Esca_(Black_Measles)": {
+  "crop": {
+   "kk": "Жүзім",
+   "ru": "Виноград",
+   "en": "Grape"
+  },
+  "disease": {
+   "kk": "Эска",
+   "ru": "Эска",
+   "en": "Esca (black measles)"
+  },
+  "healthy": false
+ },
+ "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+  "crop": {
+   "kk": "Жүзім",
+   "ru": "Виноград",
+   "en": "Grape"
+  },
+  "disease": {
+   "kk": "Изариопсис дағы",
+   "ru": "Изариопсисная пятнистость",
+   "en": "Isariopsis leaf spot"
+  },
+  "healthy": false
+ },
+ "Grape___Leafroll": {
+  "crop": {
+   "kk": "Жүзім",
+   "ru": "Виноград",
+   "en": "Grape"
+  },
+  "disease": {
+   "kk": "Жапырақтың ширатылу вирусы",
+   "ru": "Вирус скручивания листьев",
+   "en": "Leafroll disease"
+  },
+  "healthy": false
+ },
+ "Grape___healthy": {
+  "crop": {
+   "kk": "Жүзім",
+   "ru": "Виноград",
+   "en": "Grape"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Lettuce___Downy_mildew": {
+  "crop": {
+   "kk": "Салат",
+   "ru": "Салат",
+   "en": "Lettuce"
+  },
+  "disease": {
+   "kk": "Жалған ақұнтақ",
+   "ru": "Ложная мучнистая роса",
+   "en": "Downy mildew"
+  },
+  "healthy": false
+ },
+ "Lettuce___Mosaic_virus": {
+  "crop": {
+   "kk": "Салат",
+   "ru": "Салат",
+   "en": "Lettuce"
+  },
+  "disease": {
+   "kk": "Мозаика вирусы",
+   "ru": "Вирус мозаики",
+   "en": "Mosaic virus"
+  },
+  "healthy": false
+ },
+ "Lettuce___healthy": {
+  "crop": {
+   "kk": "Салат",
+   "ru": "Салат",
+   "en": "Lettuce"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Orange___Canker": {
+  "crop": {
+   "kk": "Апельсин",
+   "ru": "Апельсин",
+   "en": "Orange"
+  },
+  "disease": {
+   "kk": "Цитрус рагі (бактериоз)",
+   "ru": "Рак цитрусовых (бактериоз)",
+   "en": "Citrus canker"
+  },
+  "healthy": false
+ },
+ "Orange___Haunglongbing_(Citrus_greening)": {
+  "crop": {
+   "kk": "Апельсин",
+   "ru": "Апельсин",
+   "en": "Orange"
+  },
+  "disease": {
+   "kk": "Хуанлунбин (цитрус жасылдануы)",
+   "ru": "Хуанлунбин (позеленение цитрусовых)",
+   "en": "Huanglongbing (citrus greening)"
+  },
+  "healthy": false
+ },
+ "Peach___Bacterial_spot": {
+  "crop": {
+   "kk": "Шабдалы",
+   "ru": "Персик",
+   "en": "Peach"
+  },
+  "disease": {
+   "kk": "Бактериялық дақ",
+   "ru": "Бактериальная пятнистость",
+   "en": "Bacterial spot"
+  },
+  "healthy": false
+ },
+ "Peach___Brown_rot": {
+  "crop": {
+   "kk": "Шабдалы",
+   "ru": "Персик",
+   "en": "Peach"
+  },
+  "disease": {
+   "kk": "Жеміс шірігі (монилиоз)",
+   "ru": "Плодовая гниль (монилиоз)",
+   "en": "Brown rot"
+  },
+  "healthy": false
+ },
+ "Peach___Leaf_curl": {
+  "crop": {
+   "kk": "Шабдалы",
+   "ru": "Персик",
+   "en": "Peach"
+  },
+  "disease": {
+   "kk": "Жапырақтың бұйралануы",
+   "ru": "Курчавость листьев",
+   "en": "Leaf curl"
+  },
+  "healthy": false
+ },
+ "Peach___healthy": {
+  "crop": {
+   "kk": "Шабдалы",
+   "ru": "Персик",
+   "en": "Peach"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Pepper,_bell___Bacterial_spot": {
+  "crop": {
+   "kk": "Тәтті бұрыш",
+   "ru": "Сладкий перец",
+   "en": "Bell pepper"
+  },
+  "disease": {
+   "kk": "Бактериялық дақ",
+   "ru": "Бактериальная пятнистость",
+   "en": "Bacterial spot"
+  },
+  "healthy": false
+ },
+ "Pepper,_bell___Blossom_end_rot": {
+  "crop": {
+   "kk": "Тәтті бұрыш",
+   "ru": "Сладкий перец",
+   "en": "Bell pepper"
+  },
+  "disease": {
+   "kk": "Жеміс ұшының шіруі",
+   "ru": "Вершинная гниль",
+   "en": "Blossom end rot"
+  },
+  "healthy": false
+ },
+ "Pepper,_bell___healthy": {
+  "crop": {
+   "kk": "Тәтті бұрыш",
+   "ru": "Сладкий перец",
+   "en": "Bell pepper"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Plum___Pocket_disease": {
+  "crop": {
+   "kk": "Қара өрік",
+   "ru": "Слива",
+   "en": "Plum"
+  },
+  "disease": {
+   "kk": "Қара өрік қалташасы",
+   "ru": "Кармашки сливы",
+   "en": "Plum pocket"
+  },
+  "healthy": false
+ },
+ "Plum___healthy": {
+  "crop": {
+   "kk": "Қара өрік",
+   "ru": "Слива",
+   "en": "Plum"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Potato___Early_blight": {
+  "crop": {
+   "kk": "Картоп",
+   "ru": "Картофель",
+   "en": "Potato"
+  },
+  "disease": {
+   "kk": "Альтернариоз (ерте күйік)",
+   "ru": "Альтернариоз",
+   "en": "Early blight"
+  },
+  "healthy": false
+ },
+ "Potato___Late_blight": {
+  "crop": {
+   "kk": "Картоп",
+   "ru": "Картофель",
+   "en": "Potato"
+  },
+  "disease": {
+   "kk": "Фитофтороз (кеш күйік)",
+   "ru": "Фитофтороз",
+   "en": "Late blight"
+  },
+  "healthy": false
+ },
+ "Potato___healthy": {
+  "crop": {
+   "kk": "Картоп",
+   "ru": "Картофель",
+   "en": "Potato"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Raspberry___healthy": {
+  "crop": {
+   "kk": "Таңқурай",
+   "ru": "Малина",
+   "en": "Raspberry"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Rice___Blast": {
+  "crop": {
+   "kk": "Күріш",
+   "ru": "Рис",
+   "en": "Rice"
+  },
+  "disease": {
+   "kk": "Пирикуляриоз",
+   "ru": "Пирикуляриоз",
+   "en": "Blast"
+  },
+  "healthy": false
+ },
+ "Rice___Sheath_blight": {
+  "crop": {
+   "kk": "Күріш",
+   "ru": "Рис",
+   "en": "Rice"
+  },
+  "disease": {
+   "kk": "Ризоктониоз",
+   "ru": "Ризоктониоз",
+   "en": "Sheath blight"
+  },
+  "healthy": false
+ },
+ "Rice___healthy": {
+  "crop": {
+   "kk": "Күріш",
+   "ru": "Рис",
+   "en": "Rice"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Soybean___Frogeye_leaf_spot": {
+  "crop": {
+   "kk": "Соя",
+   "ru": "Соя",
+   "en": "Soybean"
+  },
+  "disease": {
+   "kk": "Церкоспороз (бақа көз дағы)",
+   "ru": "Церкоспороз (пятнистость «лягушачий глаз»)",
+   "en": "Frogeye leaf spot"
+  },
+  "healthy": false
+ },
+ "Soybean___healthy": {
+  "crop": {
+   "kk": "Соя",
+   "ru": "Соя",
+   "en": "Soybean"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Squash___Powdery_mildew": {
+  "crop": {
+   "kk": "Асқабақ",
+   "ru": "Тыква",
+   "en": "Squash"
+  },
+  "disease": {
+   "kk": "Ақұнтақ",
+   "ru": "Мучнистая роса",
+   "en": "Powdery mildew"
+  },
+  "healthy": false
+ },
+ "Squash___Yellow_mosaic_virus": {
+  "crop": {
+   "kk": "Асқабақ",
+   "ru": "Тыква",
+   "en": "Squash"
+  },
+  "disease": {
+   "kk": "Сары мозаика вирусы",
+   "ru": "Вирус жёлтой мозаики",
+   "en": "Yellow mosaic virus"
+  },
+  "healthy": false
+ },
+ "Squash___healthy": {
+  "crop": {
+   "kk": "Асқабақ",
+   "ru": "Тыква",
+   "en": "Squash"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Strawberry___Anthracnose": {
+  "crop": {
+   "kk": "Құлпынай",
+   "ru": "Клубника",
+   "en": "Strawberry"
+  },
+  "disease": {
+   "kk": "Антракноз",
+   "ru": "Антракноз",
+   "en": "Anthracnose"
+  },
+  "healthy": false
+ },
+ "Strawberry___Leaf_scorch": {
+  "crop": {
+   "kk": "Құлпынай",
+   "ru": "Клубника",
+   "en": "Strawberry"
+  },
+  "disease": {
+   "kk": "Жапырақ күйігі",
+   "ru": "Ожог листьев (бурая пятнистость)",
+   "en": "Leaf scorch"
+  },
+  "healthy": false
+ },
+ "Strawberry___healthy": {
+  "crop": {
+   "kk": "Құлпынай",
+   "ru": "Клубника",
+   "en": "Strawberry"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Tomato___Bacterial_spot": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Бактериялық дақ",
+   "ru": "Бактериальная пятнистость",
+   "en": "Bacterial spot"
+  },
+  "healthy": false
+ },
+ "Tomato___Early_blight": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Альтернариоз (ерте күйік)",
+   "ru": "Альтернариоз",
+   "en": "Early blight"
+  },
+  "healthy": false
+ },
+ "Tomato___Late_blight": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Фитофтороз (кеш күйік)",
+   "ru": "Фитофтороз",
+   "en": "Late blight"
+  },
+  "healthy": false
+ },
+ "Tomato___Leaf_Mold": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Кладоспориоз (жапырақ зеңі)",
+   "ru": "Кладоспориоз",
+   "en": "Leaf mold"
+  },
+  "healthy": false
+ },
+ "Tomato___Septoria_leaf_spot": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Септориоз",
+   "ru": "Септориоз",
+   "en": "Septoria leaf spot"
+  },
+  "healthy": false
+ },
+ "Tomato___Spider_mites Two-spotted_spider_mite": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Өрмекші кене",
+   "ru": "Паутинный клещ",
+   "en": "Two-spotted spider mite"
+  },
+  "healthy": false
+ },
+ "Tomato___Target_Spot": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Нысана дақ",
+   "ru": "Мишеневидная пятнистость",
+   "en": "Target spot"
+  },
+  "healthy": false
+ },
+ "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Жапырақтың сары бұйралану вирусы",
+   "ru": "Вирус жёлтой курчавости листьев",
+   "en": "Yellow leaf curl virus"
+  },
+  "healthy": false
+ },
+ "Tomato___Tomato_mosaic_virus": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Мозаика вирусы",
+   "ru": "Вирус мозаики",
+   "en": "Mosaic virus"
+  },
+  "healthy": false
+ },
+ "Tomato___healthy": {
+  "crop": {
+   "kk": "Қызанақ",
+   "ru": "Томат",
+   "en": "Tomato"
+  },
+  "disease": {
+   "kk": "Сау",
+   "ru": "Здоровое растение",
+   "en": "Healthy"
+  },
+  "healthy": true
+ },
+ "Wheat___Bacterial_leaf_streak": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Жапырақтың бактериялық жолақ дағы",
+   "ru": "Бактериальная полосатость листьев",
+   "en": "Bacterial leaf streak"
+  },
+  "healthy": false
+ },
+ "Wheat___Head_scab": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Масақ фузариозы",
+   "ru": "Фузариоз колоса",
+   "en": "Head scab (Fusarium)"
+  },
+  "healthy": false
+ },
+ "Wheat___Leaf_rust": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Қоңыр тат",
+   "ru": "Бурая ржавчина",
+   "en": "Leaf rust"
+  },
+  "healthy": false
+ },
+ "Wheat___Loose_smut": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Тозаңды қаракүйе",
+   "ru": "Пыльная головня",
+   "en": "Loose smut"
+  },
+  "healthy": false
+ },
+ "Wheat___Powdery_mildew": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Ақұнтақ",
+   "ru": "Мучнистая роса",
+   "en": "Powdery mildew"
+  },
+  "healthy": false
+ },
+ "Wheat___Septoria_blotch": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Септориоз",
+   "ru": "Септориоз",
+   "en": "Septoria leaf blotch"
+  },
+  "healthy": false
+ },
+ "Wheat___Stem_rust": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Сабақ таты",
+   "ru": "Стеблевая ржавчина",
+   "en": "Stem rust"
+  },
+  "healthy": false
+ },
+ "Wheat___Stripe_rust": {
+  "crop": {
+   "kk": "Бидай",
+   "ru": "Пшеница",
+   "en": "Wheat"
+  },
+  "disease": {
+   "kk": "Сары тат",
+   "ru": "Жёлтая ржавчина",
+   "en": "Stripe rust"
+  },
+  "healthy": false
+ }
+}
