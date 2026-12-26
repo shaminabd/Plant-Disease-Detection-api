@@ -1,0 +1,118 @@
+{
+ "model": "efficientnet_b0-774358fd",
+ "threshold": 0.55,
+ "dark_below": 35.0,
+ "blurry_below": 25.0,
+ "sets": {
+  "good_lab": {
+   "n": 200,
+   "rejected": 0.045,
+   "answers": {
+    "ok": 191,
+    "low_confidence": 6,
+    "dark": 3
+   },
+   "brightness_p5_p50": [
+    93.0,
+    121.5
+   ],
+   "sharpness_p5_p50_p95": [
+    213.2,
+    3345.5,
+    9364.0
+   ]
+  },
+  "field": {
+   "n": 200,
+   "rejected": 0.24,
+   "answers": {
+    "ok": 152,
+    "low_confidence": 39,
+    "invalid_too_small": 7,
+    "not_a_leaf": 1,
+    "dark": 1
+   },
+   "brightness_p5_p50": [
+    86.0,
+    121.9
+   ],
+   "sharpness_p5_p50_p95": [
+    140.8,
+    519.3,
+    1744.5
+   ]
+  },
+  "plantdoc": {
+   "n": 200,
+   "rejected": 0.34,
+   "answers": {
+    "ok": 132,
+    "low_confidence": 58,
+    "invalid_too_small": 9,
+    "dark": 1
+   },
+   "brightness_p5_p50": [
+    73.8,
+    119.4
+   ],
+   "sharpness_p5_p50_p95": [
+    116.1,
+    443.7,
+    1437.3
+   ]
+  },
+  "not_a_leaf": {
+   "n": 200,
+   "rejected": 0.985,
+   "answers": {
+    "not_a_leaf": 190,
+    "dark": 3,
+    "ok": 3,
+    "low_confidence": 2,
+    "blurry": 2
+   },
+   "brightness_p5_p50": [
+    59.7,
+    118.9
+   ],
+   "sharpness_p5_p50_p95": [
+    68.8,
+    664.4,
+    2200.7
+   ]
+  },
+  "blurred_lab": {
+   "n": 200,
+   "rejected": 1.0,
+   "answers": {
+    "blurry": 197,
+    "dark": 3
+   },
+   "brightness_p5_p50": [
+    93.0,
+    121.6
+   ],
+   "sharpness_p5_p50_p95": [
+    1.6,
+    1.9,
+    2.2
+   ]
+  },
+  "dark_lab": {
+   "n": 200,
+   "rejected": 1.0,
+   "answers": {
+    "dark": 200
+   },
+   "brightness_p5_p50": [
+    15.1,
+    19.8
+   ],
+   "sharpness_p5_p50_p95": [
+    7.6,
+    94.7,
+    261.8
+   ]
+  }
+ }
+}
