@@ -1,0 +1,101 @@
+# Retrieval test set (first part of DR-10): the same questions in English, Russian and Kazakh.
+# A hit = a passage of the expected class is among the first k results of a search WITHOUT
+# the class filter. Kazakh and Russian wording needs a native-speaker review.
+questions:
+  - expect: Tomato___Late_blight
+    en: Tomato leaves have oily brown blotches after cold rain, what should I do?
+    ru: На листьях томата маслянистые бурые пятна после холодных дождей, что делать?
+    kk: Суық жаңбырдан кейін қызанақ жапырағында майлы қоңыр дақтар пайда болды, не істеу керек?
+  - expect: Tomato___Spider_mites Two-spotted_spider_mite
+    en: There is fine webbing and tiny light dots on the leaves, how do I get rid of mites?
+    ru: На листьях тонкая паутина и мелкие светлые точки, как избавиться от клещей?
+    kk: Жапырақта жұқа өрмек пен ұсақ ақшыл нүктелер бар, кенеден қалай құтылуға болады?
+  - expect: Tomato___Tomato_Yellow_Leaf_Curl_Virus
+    en: Tomato leaves curl upward and turn yellow, whiteflies are everywhere.
+    ru: Листья томата скручиваются вверх и желтеют, вокруг много белокрылки.
+    kk: Қызанақ жапырақтары жоғары қарай бұралып, сарғаяды, аққанат көп.
+  - expect: Tomato___Septoria_leaf_spot
+    en: Many small spots with a white centre and dark border on the lower tomato leaves.
+    ru: На нижних листьях томата много мелких пятен со светлым центром и тёмной каймой.
+    kk: Қызанақтың төменгі жапырақтарында ортасы ақшыл, шеті қара ұсақ дақтар көп.
+  - expect: Tomato___Tomato_mosaic_virus
+    en: Can a tomato plant with mosaic virus be cured?
+    ru: Можно ли вылечить томат, заражённый вирусом мозаики?
+    kk: Мозаика вирусын жұқтырған қызанақты емдеуге бола ма?
+  - expect: Potato___Late_blight
+    en: How do I prevent late blight in potatoes?
+    ru: Как предотвратить фитофтороз картофеля?
+    kk: Картоптың фитофторозын қалай болдырмауға болады?
+  - expect: Potato___Early_blight
+    en: Dark target-like rings on old potato leaves, is a fungicide needed?
+    ru: На старых листьях картофеля тёмные кольца, как мишень. Нужен ли фунгицид?
+    kk: Картоптың ескі жапырақтарында нысана тәрізді қара шеңберлер бар, фунгицид керек пе?
+  - expect: Apple___Apple_scab
+    en: Velvety olive spots on apple leaves and fruit, when should I spray?
+    ru: Бархатистые оливковые пятна на листьях и плодах яблони, когда опрыскивать?
+    kk: Алма ағашының жапырағы мен жемісінде барқыт тәрізді зәйтүн түсті дақтар бар, қашан бүрку керек?
+  - expect: Corn_(maize)___Common_rust_
+    en: Brown powdery pustules on corn leaves, how do I protect the crop?
+    ru: На листьях кукурузы коричневые порошащие пустулы, как защитить посев?
+    kk: Жүгері жапырақтарында қоңыр ұнтақты бөртпелер бар, егісті қалай қорғауға болады?
+  - expect: Pepper,_bell___Bacterial_spot
+    en: How do I avoid bacterial spot on sweet peppers?
+    ru: Как избежать бактериальной пятнистости сладкого перца?
+    kk: Тәтті бұрыштың бактериялық дағын қалай болдырмауға болады?
+  - expect: Orange___Haunglongbing_(Citrus_greening)
+    en: Is there a cure for citrus greening?
+    ru: Лечится ли позеленение цитрусовых (хуанлунбин)?
+    kk: Цитрустың жасылдануын (хуанлунбин) емдеуге бола ма?
+  - expect: Corn_(maize)___Northern_Leaf_Blight
+    en: Long cigar-shaped gray lesions on the lower corn leaves.
+    ru: Длинные серые сигаровидные пятна на нижних листьях кукурузы.
+    kk: Жүгерінің төменгі жапырақтарында ұзын, сигара пішінді сұр дақтар.
+  # Added with the second set of diseases (2026-12-26), written before the search was run on them.
+  - expect: Cucumber___Powdery_mildew
+    en: White powder is covering my cucumber leaves, what should I do?
+    ru: Листья огурца покрываются белым порошком, что делать?
+    kk: Қияр жапырақтарын ақ ұнтақ басып жатыр, не істеу керек?
+  - expect: Cucumber___Bacterial_wilt
+    en: One cucumber vine wilted suddenly and sticky threads stretch from the cut stem.
+    ru: Одна плеть огурца внезапно завяла, из среза стебля тянутся липкие нити.
+    kk: Қиярдың бір сабағы кенет солып қалды, кесілген жерінен жабысқақ жіптер созылады.
+  - expect: Pepper,_bell___Blossom_end_rot
+    en: Why do my peppers get a dark sunken spot at the tip of the fruit?
+    ru: Почему на кончике плодов перца появляется тёмное вдавленное пятно?
+    kk: Неге бұрыш жемісінің ұшында қара шұңқыр дақ пайда болады?
+  - expect: Peach___Leaf_curl
+    en: Peach leaves are red, thick and curled in spring. When should I spray?
+    ru: Весной листья персика красные, толстые и скрученные. Когда опрыскивать?
+    kk: Көктемде шабдалы жапырақтары қызарып, қалыңдап, бұралып қалды. Қашан бүрку керек?
+  - expect: Peach___Brown_rot
+    en: Peaches rot and dry up on the tree, how do I stop it next year?
+    ru: Персики гниют и засыхают на дереве, как не допустить этого в следующем году?
+    kk: Шабдалы ағашта шіріп, кеуіп қалады, келесі жылы қалай болдырмауға болады?
+  - expect: Wheat___Stripe_rust
+    en: Yellow-orange stripes of powder along wheat leaves.
+    ru: Жёлто-оранжевые полосы порошка вдоль листьев пшеницы.
+    kk: Бидай жапырақтарының бойында сары-қызғылт ұнтақ жолақтары бар.
+  - expect: Wheat___Head_scab
+    en: Part of the wheat head is bleached with pink mould. Is the grain safe for animals?
+    ru: Часть колоса пшеницы побелела, видна розовая плесень. Можно ли давать зерно животным?
+    kk: Бидай масағының бір бөлігі ағарып, қызғылт зең пайда болды. Дәнін малға беруге бола ма?
+  - expect: Cabbage___Black_rot
+    en: Yellow V-shaped areas at the edges of cabbage leaves and black veins.
+    ru: Жёлтые V-образные участки по краям листьев капусты и чёрные жилки.
+    kk: Қырыққабат жапырағының шетінде V пішінді сары дақтар және қара жүйкелер бар.
+  - expect: Grape___Downy_mildew
+    en: White cottony growth under oily yellow spots on grape leaves.
+    ru: Белый пушистый налёт под маслянистыми жёлтыми пятнами на листьях винограда.
+    kk: Жүзім жапырағындағы майлы сары дақтардың астында мақта тәрізді ақ өңез бар.
+  - expect: Corn_(maize)___Smut
+    en: Big gray swellings with black powder on corn ears.
+    ru: Большие серые вздутия с чёрным порошком на початках кукурузы.
+    kk: Жүгері собықтарында қара ұнтағы бар үлкен сұр ісіктер пайда болды.
+  - expect: Apple___Black_rot
+    en: Rotten apples stay on the tree as black dried mummies.
+    ru: Гнилые яблоки остаются на дереве и засыхают чёрными мумиями.
+    kk: Шіріген алмалар ағашта қалып, қарайып кеуіп қалады.
+  - expect: Strawberry___Leaf_scorch
+    en: Dark purple spots without a white centre on strawberry leaves.
+    ru: Тёмно-фиолетовые пятна без белого центра на листьях клубники.
+    kk: Құлпынай жапырақтарында ортасы ақ емес қою күлгін дақтар бар.
