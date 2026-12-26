@@ -1,0 +1,86 @@
+{
+ "model": "efficientnet_b0",
+ "threshold": 0.55,
+ "least_share": 0.01,
+ "validation": [
+  {
+   "share": 0.001,
+   "refused": 0.0029
+  },
+  {
+   "share": 0.005,
+   "refused": 0.019
+  },
+  {
+   "share": 0.01,
+   "refused": 0.0341
+  },
+  {
+   "share": 0.02,
+   "refused": 0.0556
+  },
+  {
+   "share": 0.05,
+   "refused": 0.0804
+  },
+  {
+   "share": 0.1,
+   "refused": 0.1062
+  },
+  {
+   "share": 0.2,
+   "refused": 0.1452
+  }
+ ],
+ "crops_to_choose": 22,
+ "sets": {
+  "field_test": {
+   "n": 2052,
+   "first_answer_right": {
+    "crop_not_named": 0.7212,
+    "crop_named": 0.8577
+   },
+   "with_rejection": {
+    "crop_not_named": {
+     "answered": 0.771,
+     "correct_among_answered": 0.8129,
+     "correct_answers_of_all": 0.6267
+    },
+    "crop_named": {
+     "answered": 0.9167,
+     "correct_among_answered": 0.89,
+     "correct_answers_of_all": 0.8158
+    },
+    "wrong_crop_named": {
+     "answered": 0.0945,
+     "correct_among_answered": 0.0,
+     "correct_answers_of_all": 0.0
+    }
+   }
+  },
+  "plantdoc": {
+   "n": 2447,
+   "first_answer_right": {
+    "crop_not_named": 0.5795,
+    "crop_named": 0.7119
+   },
+   "with_rejection": {
+    "crop_not_named": {
+     "answered": 0.7148,
+     "correct_among_answered": 0.6804,
+     "correct_answers_of_all": 0.4863
+    },
+    "crop_named": {
+     "answered": 0.8733,
+     "correct_among_answered": 0.7567,
+     "correct_answers_of_all": 0.6608
+    },
+    "wrong_crop_named": {
+     "answered": 0.0989,
+     "correct_among_answered": 0.0,
+     "correct_answers_of_all": 0.0
+    }
+   }
+  }
+ }
+}
