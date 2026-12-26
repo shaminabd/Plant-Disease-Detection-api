@@ -5,3 +5,8 @@ __pycache__/
 *.onnx
 *.pth
 .env
+
+.venv/
+models/
+wandb/
+.ipynb_checkpoints/
