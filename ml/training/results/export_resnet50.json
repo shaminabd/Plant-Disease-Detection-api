@@ -1,0 +1,22 @@
+{
+ "model": "resnet50",
+ "version": "resnet50-60e13d53",
+ "images": 200,
+ "same_top1": 200,
+ "largest_probability_difference": 3e-06,
+ "ms_onnx": {
+  "median": 24.6,
+  "p95": 40.9
+ },
+ "ms_torch": {
+  "median": 100.3,
+  "p95": 120.4
+ },
+ "ms_heatmap": {
+  "median": 78.5,
+  "p95": 97.8
+ },
+ "cpu": "x86_64",
+ "cpu_count": 16,
+ "note": "single photo, CPU, with preprocessing, without upload and storage"
+}

@@ -1,0 +1,22 @@
+{
+ "model": "efficientnet_b0",
+ "version": "efficientnet_b0-f00f8d26",
+ "images": 200,
+ "same_top1": 200,
+ "largest_probability_difference": 7e-06,
+ "ms_onnx": {
+  "median": 6.5,
+  "p95": 10.6
+ },
+ "ms_torch": {
+  "median": 62.2,
+  "p95": 84.4
+ },
+ "ms_heatmap": {
+  "median": 31.4,
+  "p95": 41.9
+ },
+ "cpu": "x86_64",
+ "cpu_count": 16,
+ "note": "single photo, CPU, with preprocessing, without upload and storage"
+}
