@@ -1,0 +1,18 @@
+{
+ "old_field_test_known_to_both": {
+  "n": 931,
+  "accuracy": 0.1858
+ },
+ "old_plantdoc": {
+  "n": 2566,
+  "accuracy": 0.2868
+ },
+ "new_field_test_known_to_both": {
+  "n": 931,
+  "accuracy": 0.7046
+ },
+ "new_plantdoc": {
+  "n": 2566,
+  "accuracy": 0.5908
+ }
+}
