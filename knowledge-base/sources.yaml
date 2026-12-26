@@ -1,0 +1,969 @@
+# Knowledge base (FR-34). One record per source page. All pages were opened on 2026-12-26.
+#
+# Passages are SHORT SUMMARIES IN OUR OWN WORDS, not copies: the pages are copyrighted, so only
+# the facts are used and every passage links to the original (DR-12, risk R7).
+# Each passage must be checked against its page by a second team member: set `reviewed_by`.
+# part: symptoms | treatment | prevention
+
+- id: ucipm-tomato-bacterial-spot
+  title: "Bacterial Spot. Tomato: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/tomato/bacterial-spot/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Bacterial_spot
+  passages:
+    - {id: tbs-1, part: symptoms, text: "On older tomato plants bacterial spot starts mostly on the older leaves as water-soaked areas that turn dark brown or black. Green fruit gets slightly sunken spots that later become brown and scabby."}
+    - {id: tbs-2, part: treatment, text: "Copper bactericides control tomato bacterial spot only partly. They protect healthy tissue and do not cure it, so they are applied at the first sign of disease, before the next infection period, and repeated every 10 to 14 days while the weather stays warm and moist. Copper-resistant strains exist; adding mancozeb makes copper work better."}
+    - {id: tbs-3, part: prevention, text: "The best way to avoid bacterial spot of tomato is to use pathogen-free seed and disease-free transplants. Do not use sprinkler irrigation, keep cull piles away from the crop and rotate with a crop that is not a host."}
+
+- id: ucipm-tomato-early-blight
+  title: "Early Blight. Tomato: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/tomato/early-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Early_blight
+  passages:
+    - {id: teb-1, part: symptoms, text: "Early blight of tomato makes small dark leathery spots with rings inside, usually on the older leaves first. It develops when it stays cool and humid for several days after rain and stops in dry, hot weather."}
+    - {id: teb-2, part: treatment, text: "For tomato early blight a fungicide is applied when the weather favours the disease and the first signs are visible. The guideline also lists a biological fungicide for suppression. Always follow the product label."}
+    - {id: teb-3, part: prevention, text: "The early blight fungus survives in soil on residue of tomato, potato and nightshade. Destroy nightshade weeds and volunteer tomato and potato plants, and rotate crops so that infected residue has time to decompose."}
+
+- id: ucipm-tomato-late-blight
+  title: "Late Blight. Tomato: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/tomato/late-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Late_blight
+  passages:
+    - {id: tlb-1, part: symptoms, text: "Late blight of tomato begins as small water-soaked areas that quickly grow into oily purple-brown blotches, sometimes with grayish white growth under the leaf. It spreads fast when humidity is above 90% and temperatures are mild."}
+    - {id: tlb-2, part: treatment, text: "Against tomato late blight a protectant fungicide is applied before the disease develops; after an outbreak starts, applications are repeated at regular intervals and must cover the plant thoroughly. Mefenoxam no longer works against resistant strains that are widespread in California."}
+    - {id: tlb-3, part: prevention, text: "Remove volunteer tomato and potato plants and nightshades near the crop, check that transplants are free of late blight before planting, avoid sprinkler irrigation, and grow resistant tomato varieties where the disease occurs regularly."}
+
+- id: uwisc-late-blight
+  title: "Late Blight. Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/late-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Late_blight
+  passages:
+    - {id: wlb-1, part: treatment, text: "A tomato plant that already shows late blight cannot be saved. Pull it out with the roots at once, close it in a plastic bag, leave the bag in the sun for a few days and then throw it away. Do not compost diseased plants or fruit."}
+    - {id: wlb-2, part: treatment, text: "Fungicides with chlorothalonil or copper that are labelled for tomato reduce late blight only if they are applied before the disease appears. They help mostly in cool wet weather and are not needed in hot dry weather. Follow the label."}
+
+- id: ucipm-tomato-tylcv
+  title: "Tomato Yellow Leaf Curl. Tomato: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Tomato_Yellow_Leaf_Curl_Virus
+  passages:
+    - {id: tyl-1, part: symptoms, text: "Plants with tomato yellow leaf curl virus are stunted and upright; leaves are small, curl upward, look crumpled and turn yellow between the veins and at the edges. Whiteflies of the genus Bemisia spread the virus."}
+    - {id: tyl-2, part: treatment, text: "When only a few plants have tomato yellow leaf curl, pull out the diseased plants. Remove and destroy old crop residue and volunteer plants."}
+    - {id: tyl-3, part: prevention, text: "Choose varieties resistant to tomato yellow leaf curl virus, plant transplants free of virus and whiteflies, cover plants with fine-mesh row covers against whiteflies, control weeds and do not plant next to older infected fields."}
+
+- id: uwisc-septoria
+  title: "Septoria Leaf Spot. Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/septoria-leaf-spot/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Septoria_leaf_spot
+  passages:
+    - {id: tsl-1, part: symptoms, text: "Septoria leaf spot of tomato starts at the bottom of the plant: many small spots with a whitish centre and a dark border. The spots merge and the lower leaves fall."}
+    - {id: tsl-2, part: treatment, text: "Septoria leaf spot is hard to control once symptoms appear. Thinning plants or removing some branches lets air through, so leaves dry faster and the disease slows down. Fungicides for vegetables with copper or chlorothalonil can help if they are used very early, best before symptoms, and regularly after that; follow the label."}
+    - {id: tsl-3, part: prevention, text: "To prevent Septoria leaf spot destroy infested plants by burning (where allowed) or burying them, move vegetables to another part of the garden each year, choose resistant tomato varieties, leave more space between plants and use a thin layer of mulch."}
+
+- id: uwisc-tobacco-mosaic
+  title: "Tobacco Mosaic. Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/tobacco-mosaic/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied. The page is about tobacco mosaic virus, a close relative of tomato mosaic virus: to be confirmed by the reviewer."
+  reviewed_by: null
+  disease_class: Tomato___Tomato_mosaic_virus
+  passages:
+    - {id: tmv-1, part: symptoms, text: "Mosaic viruses of the tobacco mosaic group cause blotchy light and dark areas on tomato leaves, curled or narrow leaves and stunted plants. Only a laboratory test can confirm the virus."}
+    - {id: tmv-2, part: treatment, text: "There is no cure for tobacco mosaic: an infected plant stays infected for life. Burn infected plants and debris where this is allowed, or double-bag them and throw them away. Do not compost them. Then disinfect tools and wash hands with soap."}
+    - {id: tmv-3, part: prevention, text: "Mosaic virus spreads by hands and garden tools. Do not buy plants with symptoms, buy seed from a reliable supplier, wash hands with soap before touching plants, keep tobacco products away from plants and disinfect tools."}
+
+- id: ucipm-spider-mites
+  title: "Spider Mites. UC IPM Home and Landscape"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/home-and-landscape/spider-mites/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Spider_mites Two-spotted_spider_mite
+  passages:
+    - {id: tsm-1, part: symptoms, text: "Spider mites cause a pattern of tiny light dots on leaves, later a bronze or yellow colour and leaf drop. Fine webbing and moving dots on the underside of the leaf show that mites are present."}
+    - {id: tsm-2, part: treatment, text: "Against spider mites spray the undersides of the leaves with water at least once a day. If that is not enough, use insecticidal soap or insecticidal oil and cover the undersides completely. Check that mites are present first, and do not spray water-stressed plants or in very hot weather."}
+    - {id: tsm-3, part: prevention, text: "Spider mites like hot, dusty conditions and dry plants. Water regularly, keep dust down, use mulch, protect natural enemies such as predatory mites and lacewings, and avoid broad-spectrum insecticides, which often cause mite outbreaks."}
+
+- id: ucipm-potato-early-blight
+  title: "Early Blight. Potato: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/potato/early-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Potato___Early_blight
+  passages:
+    - {id: peb-1, part: symptoms, text: "Early blight of potato is a disease of stressed or ageing plants. Dark brown spots with target-like rings appear on the oldest leaves first; badly infected leaves turn yellow and fall."}
+    - {id: peb-2, part: treatment, text: "A fungicide against potato early blight is justified only when the disease starts early enough to cause real loss. Then it is applied as soon as symptoms appear and repeated every 7 to 10 days for continued protection."}
+    - {id: peb-3, part: prevention, text: "Potato early blight is kept low by good growing conditions: proper fertilisation, proper irrigation and control of other pests. Late-maturing varieties are preferred. Check plants regularly for symptoms."}
+
+- id: ucipm-potato-late-blight
+  title: "Late Blight. Potato: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/potato/late-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Potato___Late_blight
+  passages:
+    - {id: plb-1, part: symptoms, text: "Late blight of potato starts as irregular water-soaked spots with a yellowish border that quickly turn brown to purplish black; in humid weather white growth is visible under the leaf. Infected tubers get a firm brown decay."}
+    - {id: plb-2, part: treatment, text: "Apply a fungicide when potato late blight lesions appear in the field or in nearby plantings and continue every 7 to 10 days while conditions require it, more often in cool rainy weather. If tubers are at risk, make sure the vines have been completely dead for 2 to 3 weeks before harvest."}
+    - {id: plb-3, part: prevention, text: "Remove cull piles and volunteer potatoes, which carry late blight. Let air move through the crop so that leaves dry every day, and be careful with overhead sprinklers, because wet leaves favour the disease."}
+
+- id: ucipm-apple-scab
+  title: "Apple Scab. Apple: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/apple/apple-scab/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Apple___Apple_scab
+  passages:
+    - {id: asc-1, part: symptoms, text: "Apple scab shows as velvety dark olive to black spots on leaves and fruit; spots on fruit become rough and the fruit may be misshapen."}
+    - {id: asc-2, part: treatment, text: "Apple scab control depends on exact timing and full coverage of the tree: protective fungicides are applied at regular intervals from the green tip stage in spring. Sulfur, lime sulfur and approved fixed copper products are acceptable in organic growing. Read the label."}
+    - {id: asc-3, part: prevention, text: "The apple scab fungus survives winter in dead leaves on the ground, and spring rain spreads it to young leaves. Zinc sulfate and urea on the foliage in autumn make leaves fall and decompose faster, which leaves less infection for spring."}
+
+- id: ucipm-corn-common-rust
+  title: "Common Rust. Corn: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/corn/common-rust/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Corn_(maize)___Common_rust_
+  passages:
+    - {id: ccr-1, part: symptoms, text: "Common rust of corn forms golden to cinnamon brown powdery pustules on both sides of the leaf, which turn black later. Mild temperatures and very high humidity favour it."}
+    - {id: ccr-2, part: treatment, text: "Fungicides against common rust of corn are generally not needed under California conditions; the guideline relies on resistant hybrids. Conditions in other regions may differ."}
+    - {id: ccr-3, part: prevention, text: "Plant corn hybrids that are resistant to common rust."}
+
+- id: cpn-northern-corn-leaf-blight
+  title: "Northern Corn Leaf Blight of Corn. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/northern-corn-leaf-blight-of-corn
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Corn_(maize)___Northern_Leaf_Blight
+  passages:
+    - {id: cnb-1, part: symptoms, text: "Northern corn leaf blight makes long cigar-shaped gray-green lesions that later turn pale gray or tan, usually on the lower leaves first. It needs long periods of leaf wetness and moderate temperatures."}
+    - {id: cnb-2, part: treatment, text: "Several foliar fungicides are labelled for northern corn leaf blight. Choose a product registered for corn in your country and follow its label."}
+    - {id: cnb-3, part: prevention, text: "Grow corn hybrids resistant to northern corn leaf blight. The fungus survives winter in corn residue, so rotate crops and reduce residue on the soil surface by tillage."}
+
+- id: cpn-gray-leaf-spot
+  title: "Gray Leaf Spot of Corn. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/gray-leaf-spot-of-corn
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+  passages:
+    - {id: cgl-1, part: symptoms, text: "Gray leaf spot of corn makes long narrow rectangular tan lesions limited by the leaf veins; they can turn gray and join together. Warm and humid weather favours it."}
+    - {id: cgl-2, part: treatment, text: "Foliar fungicides labelled for gray leaf spot of corn are available. Choose a registered product and follow its label."}
+    - {id: cgl-3, part: prevention, text: "Gray leaf spot survives in corn residue and is worse when corn follows corn. Rotate crops, use tillage to reduce residue and choose resistant hybrids."}
+
+- id: ucipm-pepper-bacterial-spot
+  title: "Bacterial Spot. Peppers: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Pepper,_bell___Bacterial_spot
+  passages:
+    - {id: bbs-1, part: symptoms, text: "Bacterial spot of pepper starts as small angular water-soaked spots on the underside of leaves that turn brown. Fruit gets raised, cracked, wart-like brown spots."}
+    - {id: bbs-2, part: treatment, text: "A copper spray against bacterial spot of pepper is justified only under high disease pressure, for example with sprinkler irrigation. Copper-resistant strains of the bacterium are known."}
+    - {id: bbs-3, part: prevention, text: "Use tested or treated pepper seed or disease-free transplants, do not grow peppers in the same place for at least 1 year and use drip or furrow irrigation instead of overhead irrigation."}
+
+- id: ucipm-citrus-hlb
+  title: "Huanglongbing. Citrus: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/citrus/huanglongbing/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Orange___Haunglongbing_(Citrus_greening)
+  passages:
+    - {id: hlb-1, part: symptoms, text: "Huanglongbing (citrus greening) causes yellow shoots, leaves with uneven yellow and green mottling, small lopsided fruit, decline and finally death of the tree. Similar symptoms can have other causes, so a laboratory test is needed."}
+    - {id: hlb-2, part: treatment, text: "There is no cure for huanglongbing. Contact the plant protection service about testing; in California removal of trees that test positive is mandatory."}
+    - {id: hlb-3, part: prevention, text: "Huanglongbing is spread by citrus psyllids and by grafting. Watch for psyllids and keep trees, especially the roots, in good health. There are no resistant citrus varieties with edible fruit yet."}
+
+- id: uwisc-powdery-mildew-cucumber
+  title: "Powdery Mildew – Vegetables. Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/powdery-mildew-vegetables/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied. The page is about vegetables in general."
+  reviewed_by: null
+  disease_class: Cucumber___Powdery_mildew
+  passages:
+    - {id: wpm-2, part: treatment, text: "Vegetables that lose many leaves to powdery mildew year after year, cucumber among them, can be sprayed with a fungicide labelled for edible plants, for example one with sulfur, copper or chlorothalonil. Follow the label."}
+    - {id: wpm-3, part: prevention, text: "Against powdery mildew of cucumber buy resistant varieties, space plants wider so that air moves, do not over-water, and remove and destroy infected plant debris at the end of the season."}
+
+- id: ucipm-cucumber-powdery-mildew
+  title: "Powdery Mildew. Cucurbits: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/cucurbits/powdery-mildew/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied. The page is about all cucurbits."
+  reviewed_by: null
+  disease_class: Cucumber___Powdery_mildew
+  passages:
+    - {id: cpm-1, part: symptoms, text: "Powdery mildew of cucumber begins as pale yellow spots on stems, petioles and leaves; white powdery growth then covers them, and the leaves turn dull, yellow, brown and papery."}
+    - {id: cpm-2, part: treatment, text: "Treat powdery mildew of cucumber with a registered fungicide when the first symptoms appear and repeat if they come back. Alternate products with different modes of action, because resistant strains exist."}
+    - {id: cpm-3, part: prevention, text: "Plant cucumber varieties resistant to powdery mildew, keep the field clean of residue and control weeds, on which the fungus survives winter. Check plants regularly from early growth to fruiting."}
+
+- id: ucipm-squash-powdery-mildew
+  title: "Powdery Mildew. Cucurbits: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/cucurbits/powdery-mildew/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied. The page is about all cucurbits."
+  reviewed_by: null
+  disease_class: Squash___Powdery_mildew
+  passages:
+    - {id: qpm-1, part: symptoms, text: "On squash and pumpkin powdery mildew shows as pale yellow spots that become covered with white powder; leaves lose colour, may wilt in the afternoon heat and dry out."}
+    - {id: qpm-2, part: treatment, text: "Squash with powdery mildew is treated with a registered fungicide at the first symptoms, and again if symptoms return. Change between products with different modes of action."}
+    - {id: qpm-3, part: prevention, text: "Choose squash varieties resistant to powdery mildew, follow good sanitation, control weeds and inspect even resistant plants regularly."}
+
+- id: ucipm-cucumber-angular-leaf-spot
+  title: "Angular Leaf Spot. Cucurbits: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/cucurbits/angular-leaf-spot/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Cucumber___Angular_leaf_spot
+  passages:
+    - {id: cal-1, part: symptoms, text: "Angular leaf spot of cucumber makes water-soaked spots limited by the leaf veins, later gray or tan and sometimes with a yellow halo. Dry tissue falls out and the leaf looks torn."}
+    - {id: cal-2, part: treatment, text: "Treat angular leaf spot of cucumber when symptoms first appear if cool and rainy weather is expected. Copper hydroxide is the product type listed by the guideline. Follow the label."}
+    - {id: cal-3, part: prevention, text: "Against angular leaf spot use resistant cucumber varieties and pathogen-free seed, rotate away from cucurbits, limit overhead irrigation and pick fruit only when the vines are dry."}
+
+- id: uwisc-cucumber-bacterial-wilt
+  title: "Bacterial Wilt of Cucurbits. Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/bacterial-wilt-of-cucurbits/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Cucumber___Bacterial_wilt
+  passages:
+    - {id: cbw-1, part: symptoms, text: "With bacterial wilt the leaves of one cucumber vine wilt first, then the whole plant wilts and dies. Sticky threads between the two halves of a cut stem that are slowly pulled apart point to this disease."}
+    - {id: cbw-2, part: treatment, text: "A cucumber plant with bacterial wilt cannot be cured and sprays do not help it. Remove infected plants immediately and burn them where allowed or bury them. Do not compost them."}
+    - {id: cbw-3, part: prevention, text: "Bacterial wilt is carried by cucumber beetles. Protect young cucumber plants with row covers and look for beetles two to three times a week early in the season. If beetles are very numerous, a suitable insecticide is used according to its label."}
+
+- id: uwisc-blossom-end-rot
+  title: "Blossom End Rot. Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/blossom-end-rot/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Pepper,_bell___Blossom_end_rot
+  passages:
+    - {id: ber-1, part: symptoms, text: "Blossom end rot of pepper is not an infection. The tip of the fruit gets water-soaked spots that grow into dark, sunken, leathery areas, sometimes on the side of the fruit and similar to sunscald."}
+    - {id: ber-2, part: treatment, text: "Blossom end rot comes from a lack of calcium in the fruit, most often because uneven watering stops the plant from taking calcium up. Water evenly, neither too much nor too little, and mulch the soil in dry periods."}
+    - {id: ber-3, part: prevention, text: "To prevent blossom end rot of pepper do not damage roots when hoeing, do not over-fertilise and prefer nitrate to ammonium nitrogen. Test the soil and add calcium, for example lime, only if there is too little."}
+
+- id: ucipm-blossom-end-rot
+  title: "Blossom End Rot. UC IPM Home and Landscape"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/home-and-landscape/blossom-end-rot/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Pepper,_bell___Blossom_end_rot
+  passages:
+    - {id: beu-2, part: treatment, text: "Blossom end rot of peppers and tomatoes is not caused by a pathogen, so pesticides do not solve it."}
+
+- id: cornell-tomato-leaf-mold
+  title: "Tomato Leaf Mold"
+  publisher: Cornell University, Cornell Vegetables
+  url: https://www.vegetables.cornell.edu/pest-management/disease-factsheets/tomato-leaf-mold/
+  type: extension guide
+  language: en
+  licence_note: "(c) Cornell University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Leaf_Mold
+  passages:
+    - {id: tlm-1, part: symptoms, text: "Tomato leaf mold is mostly a greenhouse disease. Light green spots appear on the lower leaves first, olive-green mould grows on them, later the spots die and leaves fall."}
+    - {id: tlm-2, part: treatment, text: "In a greenhouse remove tomato plants with leaf mold and the plants next to them, throw the material away and sterilise the equipment. Products with copper, chlorothalonil or azoxystrobin with difenoconazole gave control; follow the label."}
+    - {id: tlm-3, part: prevention, text: "Grow tomato varieties resistant to leaf mold, buy clean seed from a reliable supplier and rotate crops in greenhouses. The fungus needs humidity above 85% and can survive on plant debris."}
+
+- id: lucid-tomato-target-spot
+  title: "Tomato Target Spot (Fact Sheet 163). Pacific Pests, Pathogens and Weeds"
+  publisher: Pacific Pests, Pathogens and Weeds (Lucidcentral)
+  url: https://apps.lucidcentral.org/pppw_v11/text/web_mini/entities/tomato_target_spot_163.htm
+  type: extension guide
+  language: en
+  licence_note: "(c) Pacific Pests, Pathogens and Weeds. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Tomato___Target_Spot
+  passages:
+    - {id: tts-1, part: symptoms, text: "Target spot of tomato starts on older leaves and moves up quickly in wet weather. Larger spots have rings inside."}
+    - {id: tts-2, part: treatment, text: "Against tomato target spot start a fungicide with chlorothalonil, copper or mancozeb when the spots are seen and stop 3 to 4 weeks before the last harvest. Follow the label. Remove lower leaves after their fruit trusses are picked."}
+    - {id: tts-3, part: prevention, text: "To prevent target spot check tomato seedlings in the nursery, do not plant a new crop next to an old one, weed, collect and destroy plant remains after harvest, use tolerant varieties and rotate crops for 3 years."}
+
+- id: pnw-eggplant-cercospora
+  title: "Eggplant: Cercospora Leaf Spot. PNW Plant Disease Management Handbook"
+  publisher: Pacific Northwest Pest Management Handbooks
+  url: https://pnwhandbooks.org/plantdisease/host-disease/eggplant-solanum-melongena-cercospora-leaf-spot
+  type: extension guide
+  language: en
+  licence_note: "(c) Pacific Northwest Extension, Oregon State University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Eggplant___Cercospora_leaf_spot
+  passages:
+    - {id: ecl-1, part: symptoms, text: "Cercospora leaf spot of eggplant starts on the oldest leaves as small round yellowish spots that turn gray to brown, sometimes with rings; the centres may fall out. Fruit is not attacked."}
+    - {id: ecl-2, part: treatment, text: "Remove and destroy eggplant leaves with Cercospora spots. Fungicides, for example with chlorothalonil, are labelled for this disease in the USA; copper alone is not recommended. Use only a product registered for eggplant."}
+    - {id: ecl-3, part: prevention, text: "Use pathogen-free eggplant transplants, drip instead of overhead irrigation, wider spacing and weed control, and do not over-water. Bury infected debris, because the fungus survives in it for at least one year."}
+
+- id: cornell-cabbage-alternaria
+  title: "Alternaria Leaf Spot of Brassicas"
+  publisher: Cornell University, Cornell Vegetables
+  url: https://www.vegetables.cornell.edu/pest-management/disease-factsheets/alternaria-leaf-spot-of-brassicas/
+  type: extension guide
+  language: en
+  licence_note: "(c) Cornell University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Cabbage___Alternaria_leaf_spot
+  passages:
+    - {id: bal-1, part: symptoms, text: "Alternaria leaf spot of cabbage begins as tiny black specks, usually on older lower leaves, that grow into target-like spots with rings and a yellow halo. Sooty black spores form in humid weather."}
+    - {id: bal-2, part: treatment, text: "Fungicides can help control Alternaria leaf spot of cabbage; chlorothalonil and azoxystrobin are commonly used in New York. Follow the product label."}
+    - {id: bal-3, part: prevention, text: "Alternaria of cabbage survives in infected seed, plant debris and brassica weeds. Use clean seed, remove or bury debris, control these weeds and keep a 3-year rotation without brassicas."}
+
+- id: ucipm-cabbage-black-rot
+  title: "Black Rot. Cole Crops: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/cole-crops/black-rot/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Cabbage___Black_rot
+  passages:
+    - {id: bbr-1, part: symptoms, text: "Black rot of cabbage makes yellow V-shaped areas at the leaf edges that dry and turn tan. In badly infected plants the veins of petioles and stems turn black."}
+    - {id: bbr-2, part: treatment, text: "The guideline for black rot of cabbage lists no treatment for plants that are already infected. The bacterium stays in infected debris, so deep ploughing that buries all of it is used to make it decompose faster."}
+    - {id: bbr-3, part: prevention, text: "Against black rot plant tested cabbage seed and disease-free transplants, do not grow brassicas on infested land more often than every 2 years, remove brassica weeds and volunteers, avoid sprinklers and choose resistant varieties."}
+
+- id: ucipm-lettuce-downy-mildew
+  title: "Downy Mildew. Lettuce: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/lettuce/downy-mildew/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Lettuce___Downy_mildew
+  passages:
+    - {id: ldm-1, part: symptoms, text: "Downy mildew of lettuce causes light green to yellow angular spots on the upper side of leaves and white fluffy growth below them. Older leaves are attacked first."}
+    - {id: ldm-2, part: treatment, text: "Most fungicides against downy mildew of lettuce only protect, so they are applied before infection. Use them where resistant varieties are not available and follow the label."}
+    - {id: ldm-3, part: prevention, text: "Resistant lettuce varieties are the most effective protection from downy mildew. Protect transplants grown in greenhouses and use drip irrigation, which keeps leaves drier."}
+
+- id: ucipm-lettuce-mosaic
+  title: "Lettuce Mosaic. Lettuce: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/lettuce/lettuce-mosaic/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Lettuce___Mosaic_virus
+  passages:
+    - {id: lmv-1, part: symptoms, text: "Lettuce infected with mosaic virus when young is stunted and deformed, sometimes with a mosaic pattern, and forms no head. Later infection gives yellow, twisted outer leaves."}
+    - {id: lmv-2, part: treatment, text: "The guideline for lettuce mosaic virus lists no treatment for infected plants. Plough down lettuce fields soon after harvest so that they do not remain a source of the virus."}
+    - {id: lmv-3, part: prevention, text: "Against lettuce mosaic virus plant seed tested for the virus, control weeds inside and around the field, manage aphids well, keep a period without lettuce and use resistant varieties where available."}
+
+- id: ucipm-garlic-rust
+  title: "Rust. Onion and Garlic: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/onion-and-garlic/rust/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Garlic___Rust
+  passages:
+    - {id: gru-1, part: symptoms, text: "Garlic rust forms small oval to diamond-shaped orange pustules on the leaves, older leaves first. Badly affected leaves turn yellow and dry, and bulbs stay small."}
+    - {id: gru-2, part: treatment, text: "A fungicide against garlic rust may be needed when more than a few pustules develop. It works best as prevention, started as soon as the weather favours the disease. Follow the label."}
+    - {id: gru-3, part: prevention, text: "Against garlic rust keep onions, garlic and leeks off the field for 2 to 3 years, destroy volunteer plants, keep such fields apart and plant in well-drained soil."}
+
+- id: ucipm-garlic-leaf-blight
+  title: "Purple Blotch and Stemphylium Leaf Blight. Onion and Garlic: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/onion-and-garlic/purple-blotch-and-stemphylium-leaf-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied. The page treats onion and garlic together."
+  reviewed_by: null
+  disease_class: Garlic___Leaf_blight
+  passages:
+    - {id: glb-1, part: symptoms, text: "Stemphylium leaf blight of garlic and onion makes oval tan to brown spots with yellow streaks along the leaf. Many small spots join and the leaf dries."}
+    - {id: glb-2, part: treatment, text: "Fungicides are the main tool against Stemphylium leaf blight of garlic when it occurs on its own. Sprays are needed more often when leaves stay wet for more than 12 hours a night. Follow the label."}
+    - {id: glb-3, part: prevention, text: "Stemphylium leaf blight often follows damage from downy mildew, so controlling downy mildew on garlic and onion is the key prevention."}
+
+- id: ucipm-bean-halo-blight
+  title: "Halo Blight. Dry Beans: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/dry-beans/halo-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Bean___Halo_blight
+  passages:
+    - {id: bhb-1, part: symptoms, text: "Halo blight of bean starts as tiny water-soaked spots under the leaf; they turn brown and get a light green to yellow halo. Pods get sunken reddish-brown spots."}
+    - {id: bhb-2, part: treatment, text: "The guideline for bean halo blight lists no treatment for infected plants. In fields that had the disease, plough infested debris in deeply."}
+    - {id: bhb-3, part: prevention, text: "Infected seed is the main source of halo blight. Plant certified disease-free bean seed, avoid sprinkler irrigation and rotate with a crop that is not a legume for 2 to 3 years."}
+
+- id: ucipm-bean-common-mosaic
+  title: "Bean Common Mosaic. Dry Beans: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/dry-beans/bean-common-mosaic/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Bean___Mosaic_virus
+  passages:
+    - {id: bcm-1, part: symptoms, text: "Bean common mosaic virus gives light and dark green mosaic on bean leaves, with puckering, blisters and downward curling. Plants infected young are stunted."}
+    - {id: bcm-2, part: treatment, text: "The guideline for bean common mosaic virus lists no treatment for infected plants; control is based on seed and varieties."}
+    - {id: bcm-3, part: prevention, text: "Bean common mosaic virus spreads with seed and aphids. Plant certified disease-free seed or resistant bean varieties, and place susceptible varieties away from other bean fields."}
+
+- id: csu-bean-rust
+  title: "Rust of Dry Beans"
+  publisher: Colorado State University Extension
+  url: https://extension.colostate.edu/resource/rust-of-dry-beans/
+  type: extension guide
+  language: en
+  licence_note: "(c) Colorado State University Extension. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Bean___Rust
+  passages:
+    - {id: bru-1, part: symptoms, text: "Bean rust starts as small yellow or white raised spots that become reddish-brown pustules. Their powder rubs off on the fingers. Leaves may curl, dry and fall early."}
+    - {id: bru-2, part: treatment, text: "Bean varieties that are susceptible to rust depend on a timely fungicide when rust pressure is severe. Choose a product registered for beans and follow the label."}
+    - {id: bru-3, part: prevention, text: "Against bean rust rotate crops for 2 to 3 years, work bean debris into the soil, plant at the recommended time, choose resistant varieties and time sprinkling so that leaves dry before dark."}
+
+- id: cpn-soybean-frogeye
+  title: "Frogeye Leaf Spot of Soybean. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/frogeye-leaf-spot-of-soybean
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Soybean___Frogeye_leaf_spot
+  passages:
+    - {id: sfe-1, part: symptoms, text: "Frogeye leaf spot of soybean makes small gray spots with reddish-brown borders, mostly on the upper side of leaves. In severe cases leaves fall early."}
+    - {id: sfe-2, part: treatment, text: "Foliar fungicides applied from late flowering to pod filling can reduce frogeye leaf spot of soybean. Some strains may be resistant, so ask a local specialist and follow the label."}
+    - {id: sfe-3, part: prevention, text: "Grow soybean varieties resistant to frogeye leaf spot, rotate with corn, small grains or alfalfa and use tillage, because the fungus survives in crop residue and seed."}
+
+- id: uwisc-corn-smut
+  title: "Common Corn Smut. Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/common-corn-smut/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Corn_(maize)___Smut
+  passages:
+    - {id: csm-1, part: symptoms, text: "Common smut of corn makes swollen silvery-white to green galls on ears, tassels, leaves and stalks. Ripe galls burst and release black powder."}
+    - {id: csm-2, part: treatment, text: "Corn smut cannot be treated once galls have formed, and fungicides do not work well. Cut off the galls before they burst and burn them where allowed or bury them."}
+    - {id: csm-3, part: prevention, text: "Against corn smut plant resistant varieties, do not injure plants when weeding, keep nitrogen balanced according to a soil test and rotate crops."}
+
+- id: ucipm-rice-blast
+  title: "Rice Blast. Rice: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/rice/rice-blast/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Rice___Blast
+  passages:
+    - {id: rbl-1, part: symptoms, text: "Rice blast makes diamond-shaped leaf spots with a gray or white centre and a brown border. Infection below the panicle can leave it white and empty."}
+    - {id: rbl-2, part: treatment, text: "Leaf blast of rice usually needs no fungicide unless large areas are dying. If leaf blast is present, a treatment at early heading can protect the panicles. Follow the label."}
+    - {id: rbl-3, part: prevention, text: "Against rice blast plant certified seed and resistant varieties, destroy infested residue, keep the field continuously flooded and avoid too much nitrogen."}
+
+- id: frontiers-rice-sheath-blight
+  title: "Sheath blight of rice: a review (Frontiers in Plant Science, 2022)"
+  publisher: Frontiers in Plant Science (via PubMed Central)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9111526/
+  type: review article
+  language: en
+  licence_note: "(c) The authors, open access under CC BY. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Rice___Sheath_blight
+  passages:
+    - {id: rsb-2, part: treatment, text: "Sheath blight of rice is mostly controlled with fungicides. Long use of one product makes the fungus resistant, so products are combined or changed. Use one registered for rice and follow the label."}
+    - {id: rsb-3, part: prevention, text: "Dense planting and too much nitrogen make rice sheath blight worse. Leave wider spacing and split the nitrogen into several smaller doses. No rice variety is fully resistant, some are partly resistant."}
+
+- id: unl-wheat-bacterial-streak
+  title: "Bacterial Streak and Black Chaff in Wheat Fields. CropWatch"
+  publisher: University of Nebraska-Lincoln, CropWatch
+  url: https://cropwatch.unl.edu/bacterial-streak-and-black-chaff-wheat-fields-unl-cropwatch-june-14-2013/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Nebraska-Lincoln. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Bacterial_leaf_streak
+  passages:
+    - {id: wbs-1, part: symptoms, text: "Bacterial leaf streak of wheat gives brown dead streaks on leaves that join into large areas, most visible after heading. On heads it causes black stripes, called black chaff."}
+    - {id: wbs-2, part: treatment, text: "The source gives no treatment for wheat plants with bacterial leaf streak, and there is no commercial seed treatment against it."}
+    - {id: wbs-3, part: prevention, text: "Bacterial leaf streak of wheat is carried mainly by seed. Do not sow infested seed, avoid highly susceptible varieties and irrigate so that the crop does not stay wet for long."}
+
+- id: cpn-wheat-head-scab
+  title: "Fusarium Head Blight of Wheat. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/fusarium-head-blight-of-wheat
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Head_scab
+  passages:
+    - {id: wfh-1, part: symptoms, text: "Fusarium head blight (scab) bleaches parts of the wheat head; pink or orange spore masses may be visible. Kernels are shrivelled and chalky and contain toxins."}
+    - {id: wfh-2, part: treatment, text: "When the weather favours head scab, a triazole fungicide labelled for it is applied to wheat at early flowering. Strobilurins should not be used, because they can increase toxins. Harvest affected fields separately and test the grain for mycotoxins before feeding it."}
+    - {id: wfh-3, part: prevention, text: "Against head scab grow moderately resistant wheat, sow disease-free seed, help residue decompose by tillage and rotate for at least one year away from corn and small grains."}
+
+- id: cpn-wheat-leaf-rust
+  title: "Leaf Rust of Wheat. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/leaf-rust-of-wheat
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Leaf_rust
+  passages:
+    - {id: wlr-1, part: symptoms, text: "Leaf rust of wheat forms scattered orange-brown pustules, first on lower leaves. They do not make a striped pattern and do not tear the leaf strongly."}
+    - {id: wlr-2, part: treatment, text: "If a fungicide is used against leaf rust of wheat, it is applied preventively to protect the flag leaf. The decision depends on the variety, the weather forecast and the expected yield."}
+    - {id: wlr-3, part: prevention, text: "Growing resistant wheat varieties is an important way to prevent leaf rust."}
+
+- id: cpn-wheat-stem-rust
+  title: "Stem Rust of Wheat. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/stem-rust-of-wheat
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Stem_rust
+  passages:
+    - {id: wsr-1, part: symptoms, text: "Stem rust of wheat makes red to orange pustules on stems and leaves with torn, ragged edges, usually after heading."}
+    - {id: wsr-2, part: treatment, text: "When a fungicide is needed against stem rust of wheat, it is applied preventively to protect the flag leaf. Follow the label."}
+    - {id: wsr-3, part: prevention, text: "Against stem rust grow resistant wheat varieties, sow spring wheat early and destroy volunteer wheat and barley after harvest."}
+
+- id: cpn-wheat-stripe-rust
+  title: "Stripe Rust of Wheat. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/stripe-rust-of-wheat
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Stripe_rust
+  passages:
+    - {id: wyr-1, part: symptoms, text: "Stripe (yellow) rust of wheat forms yellow-orange pustules in lines along mature leaves. Cool wet weather favours it."}
+    - {id: wyr-2, part: treatment, text: "Fungicides against stripe rust of wheat are applied preventively to protect the flag leaf, after scouting and checking the variety and the weather forecast."}
+    - {id: wyr-3, part: prevention, text: "Against stripe rust plant resistant wheat varieties, avoid too much fertiliser and irrigation and control volunteer wheat."}
+
+- id: cpn-wheat-septoria
+  title: "Septoria Tritici Blotch of Wheat. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/septoria-tritici-blotch-of-wheat
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Septoria_blotch
+  passages:
+    - {id: wse-1, part: symptoms, text: "Septoria blotch of wheat makes long tan-brown spots with dark dots inside, first on lower leaves. Cool wet weather moves it up the plant."}
+    - {id: wse-2, part: treatment, text: "Fungicides are labelled for Septoria blotch of wheat. Before spraying inspect the field and consider the variety, the weather forecast and the expected yield."}
+    - {id: wse-3, part: prevention, text: "Against Septoria blotch grow less susceptible wheat varieties, rotate crops and help the residue decompose, because the fungus survives winter on it."}
+
+- id: ucipm-wheat-powdery-mildew
+  title: "Powdery Mildew. Small Grains: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/small-grains/powdery-mildew/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Powdery_mildew
+  passages:
+    - {id: wpo-1, part: symptoms, text: "Powdery mildew of wheat shows as white cottony patches on the upper side of lower leaves, which later turn gray-brown."}
+    - {id: wpo-2, part: treatment, text: "Fungicides against powdery mildew of wheat usually do not pay off, but they can partly control an outbreak when applied between tillering and heading. Follow the label."}
+    - {id: wpo-3, part: prevention, text: "Against powdery mildew choose more resistant wheat varieties, rotate crops, remove straw or work residue into the soil and control volunteer grain and weeds."}
+
+- id: ucipm-wheat-loose-smut
+  title: "Loose Smut. Small Grains: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/small-grains/loose-smut/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Loose_smut
+  passages:
+    - {id: wls-1, part: symptoms, text: "Loose smut replaces wheat kernels with olive-black spore masses. Later only the bare stem of the head remains."}
+
+- id: cpn-wheat-loose-smut
+  title: "Loose Smut of Wheat. Crop Protection Network Encyclopedia"
+  publisher: Crop Protection Network
+  url: https://cropprotectionnetwork.org/encyclopedia/loose-smut-of-wheat
+  type: extension guide
+  language: en
+  licence_note: "(c) Crop Protection Network, all rights reserved. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Wheat___Loose_smut
+  passages:
+    - {id: wlo-2, part: treatment, text: "Smutted wheat heads cannot give grain: the infection was already inside the seed. Do not keep seed from a field with loose smut."}
+    - {id: wlo-3, part: prevention, text: "Loose smut appears only if infected seed is sown. Plant certified wheat seed and less susceptible varieties; a fungicide seed treatment controls loose smut effectively."}
+
+- id: osu-apple-black-rot
+  title: "Black Rot of Apple. Ohioline Fact Sheet"
+  publisher: Ohio State University Extension (Ohioline)
+  url: https://ohioline.osu.edu/factsheet/plpath-fru-07
+  type: extension guide
+  language: en
+  licence_note: "(c) The Ohio State University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Apple___Black_rot
+  passages:
+    - {id: abr-1, part: symptoms, text: "Black rot of apple starts as one light brown spot, usually at the calyx end of the fruit, and grows with brown and black rings. The fruit stays firm and dries into a black mummy."}
+    - {id: abr-2, part: treatment, text: "Take mummified apples off the tree and prune out dead wood, because black rot survives in them. Fungicides combined with sanitation help against the fruit rot but not against cankers on weak trees."}
+    - {id: abr-3, part: prevention, text: "Against black rot keep apple trees strong: prune every year and fertilise in balance. Remove piles of prunings from the orchard or burn them where this is allowed."}
+
+- id: uwisc-cedar-apple-rust
+  title: "Gymnosporangium Rusts (Cedar-Apple Rusts). Wisconsin Horticulture (UW Plant Disease Facts)"
+  publisher: University of Wisconsin-Madison, Division of Extension
+  url: https://hort.extension.wisc.edu/articles/cedar-apple-rust/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Wisconsin System. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Apple___Cedar_apple_rust
+  passages:
+    - {id: acr-1, part: symptoms, text: "Cedar apple rust gives round yellow-orange spots on apple leaves in late spring and later small tubes under the leaf. The fungus needs both juniper and apple to live."}
+    - {id: acr-2, part: treatment, text: "Rust spots on apple leaves can mostly be ignored, because they rarely harm the tree for long. Swollen infected branches are pruned well below the swelling, and tools are disinfected between cuts. Fungicides are a last resort."}
+    - {id: acr-3, part: prevention, text: "The best protection from cedar apple rust is not to grow junipers close to apple trees. Where both are wanted, ask for resistant varieties."}
+
+- id: ucipm-apple-mosaic
+  title: "Apple Mosaic. UC IPM Home and Landscape"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/home-and-landscape/apple-mosaic/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Apple___Mosaic_virus
+  passages:
+    - {id: amv-1, part: symptoms, text: "Apple mosaic virus makes apple leaves pale yellow or white along the veins with large pale spots that turn brown; leaves fall early."}
+    - {id: amv-2, part: treatment, text: "There is no way to cure a tree with apple mosaic virus. The only solution is to remove the tree and replace it."}
+    - {id: amv-3, part: prevention, text: "Apple mosaic virus spreads by grafting and through joined roots. Buy virus-free trees from a reliable supplier."}
+
+- id: ucipm-cherry-powdery-mildew
+  title: "Powdery Mildew. Cherry: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/cherry/powdery-mildew/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Cherry_(including_sour)___Powdery_mildew
+  passages:
+    - {id: hpm-1, part: symptoms, text: "Powdery mildew of cherry is a white web-like growth on leaves, shoots or fruit."}
+    - {id: hpm-2, part: treatment, text: "Treat cherry trees immediately if powdery mildew is found on leaves or inner shoots. Do not use the same or a similar fungicide more than twice a year. Follow the label."}
+    - {id: hpm-3, part: prevention, text: "To protect cherry fruit from powdery mildew, a registered fungicide is sprayed soon after petal fall and again 2 to 3 weeks later if needed. Watch the shoots inside the crown, where the disease is strongest."}
+
+- id: osu-cherry-leaf-spot
+  title: "Cherry Leaf Spot. Ohioline Fact Sheet"
+  publisher: Ohio State University Extension (Ohioline)
+  url: https://ohioline.osu.edu/factsheet/plpath-fru-40
+  type: extension guide
+  language: en
+  licence_note: "(c) The Ohio State University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Cherry_(including_sour)___Leaf_spot
+  passages:
+    - {id: hls-1, part: symptoms, text: "Cherry leaf spot gives small round purple spots on the upper side of leaves that turn reddish-brown and may fall out. Leaves drop early."}
+    - {id: hls-2, part: treatment, text: "In commercial orchards cherry leaf spot is controlled mainly with fungicide sprays. Choose a product registered for cherry and follow the label."}
+    - {id: hls-3, part: prevention, text: "The leaf spot fungus survives winter in fallen cherry leaves: collect and destroy them in late autumn. Plant in a sunny airy place and prune to open the crown so that leaves dry faster."}
+
+- id: ucipm-peach-brown-rot
+  title: "Brown Rot Blossom and Twig Blight. Peach: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/peach/brown-rot-blossom-and-twig-blight/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Peach___Brown_rot
+  passages:
+    - {id: pbb-1, part: symptoms, text: "Brown rot of peach kills blossoms and twigs, with gum at the base of infected flowers. Gray-brown spores form in humid weather, and rotten fruit dries into mummies."}
+    - {id: pbb-2, part: treatment, text: "Take the fruit left on peach trees off soon after harvest, before it turns into mummies, because brown rot survives winter on them."}
+
+- id: ucipm-peach-ripe-fruit-rot
+  title: "Ripe Fruit Rot. Peach: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/peach/ripe-fruit-rot/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Peach___Brown_rot
+  passages:
+    - {id: pbf-2, part: treatment, text: "Fungicides against brown rot of peach fruit prevent infection but do not cure it, and they cannot protect injured fruit. If needed, a registered product is used in the last 4 weeks before harvest, keeping the waiting period on the label."}
+    - {id: pbf-3, part: prevention, text: "Against brown rot of peach remove blighted twigs, remove thinned fruit or turn it into the soil, do not give too much nitrogen and water, and control insects that damage the fruit."}
+
+- id: ucipm-peach-leaf-curl
+  title: "Peach Leaf Curl. UC IPM Home and Landscape"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/home-and-landscape/peach-leaf-curl/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Peach___Leaf_curl
+  passages:
+    - {id: plc-1, part: symptoms, text: "Peach leaf curl shows in spring as reddish, thick, puckered leaves that curl, later turn grayish white and fall."}
+    - {id: plc-2, part: treatment, text: "Once peach leaf curl is visible in spring, spraying does not help and may harm the leaves. Removing curled leaves has not been shown to improve control. The tree is treated after leaf fall."}
+    - {id: plc-3, part: prevention, text: "Choose peach varieties resistant to leaf curl. Other trees are sprayed every year after leaf fall and before buds open, for example with a copper product, following the label."}
+
+- id: osu-peach-bacterial-spot
+  title: "Bacterial Spot of Stone Fruits. Ohioline Fact Sheet"
+  publisher: Ohio State University Extension (Ohioline)
+  url: https://ohioline.osu.edu/factsheet/plpath-fru-38
+  type: extension guide
+  language: en
+  licence_note: "(c) The Ohio State University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Peach___Bacterial_spot
+  passages:
+    - {id: pbs-1, part: symptoms, text: "Bacterial spot of peach makes small angular purple to rusty-brown leaf spots that fall out and leave holes. Fruit gets small dark sunken spots and cracks."}
+    - {id: pbs-2, part: treatment, text: "No spray programme fully controls bacterial spot of peach, and in a home garden spraying is not considered practical. Prune yearly in dry weather late in the dormant season so that air dries the leaves."}
+    - {id: pbs-3, part: prevention, text: "Against bacterial spot plant healthy trees of resistant peach varieties in a sunny place with moving air and good drainage. Fertilise only as much as steady growth needs."}
+
+- id: rhs-pocket-plum
+  title: "Pocket Plum"
+  publisher: Royal Horticultural Society
+  url: https://www.rhs.org.uk/disease/pocket-plum
+  type: gardening advice
+  language: en
+  licence_note: "(c) The Royal Horticultural Society. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Plum___Pocket_disease
+  passages:
+    - {id: ppo-1, part: symptoms, text: "Pocket plum makes young plums long and hollow without a stone. A white bloom appears on them, then they shrivel and fall."}
+    - {id: ppo-2, part: treatment, text: "Cut out plum branches with pocket plum, witches' brooms and deformed fruit thoroughly before the white bloom of spores appears."}
+    - {id: ppo-3, part: prevention, text: "Removing infected plum fruit and branches every year lowers the risk of pocket plum but does not remove it fully, because spores also fly in from other Prunus trees nearby."}
+
+- id: osu-grape-black-rot
+  title: "Grape Black Rot. Ohioline Fact Sheet"
+  publisher: Ohio State University Extension (Ohioline)
+  url: https://ohioline.osu.edu/factsheet/plpath-fru-24
+  type: extension guide
+  language: en
+  licence_note: "(c) The Ohio State University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Grape___Black_rot
+  passages:
+    - {id: gbr-1, part: symptoms, text: "Black rot of grape makes tan leaf spots with a dark border and tiny black dots. Berries turn brown, shrivel and become hard black mummies that stay on the cluster."}
+    - {id: gbr-2, part: treatment, text: "Remove grape berries and leaves with black rot as soon as they are seen in small plantings. Fungicides work when they are sprayed from early bloom until three to four weeks after bloom. Follow the label."}
+    - {id: gbr-3, part: prevention, text: "Removing dried mummies from the vines and the ground reduces black rot of grape most. Prune out diseased canes and tendrils in winter and plant in a sunny, airy place."}
+
+- id: ucipm-grape-downy-mildew
+  title: "Downy Mildew. Grape: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/grape/downy-mildew/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Grape___Downy_mildew
+  passages:
+    - {id: gdm-1, part: symptoms, text: "Downy mildew of grape makes yellowish oily or angular leaf spots with dense white cottony growth. Young berries turn grayish and get a downy cover."}
+    - {id: gdm-2, part: treatment, text: "Preventive fungicides against downy mildew of grape must be applied before infection, and new growth is not protected. Where the disease occurred before, early copper sprays are used, especially in wet springs. Follow the label."}
+    - {id: gdm-3, part: prevention, text: "Against downy mildew of grape drain the soil well, reduce infected material left for winter and, with sprinklers, make the interval between irrigations as long as possible."}
+
+- id: ucipm-grape-esca
+  title: "Esca (Black Measles). Grape: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Grape___Esca_(Black_Measles)
+  passages:
+    - {id: ges-1, part: symptoms, text: "Esca of grape gives dark red or yellow stripes between the leaf veins that dry out, and small dark spots with a purple ring on berries."}
+    - {id: ges-2, part: treatment, text: "Esca lives in the wood of the vine and fungicides cannot remove it."}
+
+- id: ucipm-grape-trunk-diseases
+  title: "Eutypa Dieback and other trunk diseases. Grape: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/grape/eutypa-dieback/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied. The esca page of the same guide refers to this page for management."
+  reviewed_by: null
+  disease_class: Grape___Esca_(Black_Measles)
+  passages:
+    - {id: get-2, part: treatment, text: "In a vineyard with esca or another trunk disease, cut off the diseased parts in dry summer weather down to healthy wood and destroy them. A new trunk can be grown from below."}
+    - {id: get-3, part: prevention, text: "Grape trunk diseases such as esca enter through pruning wounds. Prune as late as possible in the dormant season, protect the cuts with a wound sealant, and start this while the vines are young."}
+
+- id: uky-grape-leaf-spots
+  title: "Leaf Spots of Grapes. Scouting Guide for Problems of Fruit"
+  publisher: University of Kentucky, Martin-Gatton College of Agriculture
+  url: https://fruitscout.mgcafe.uky.edu/leaf-spots-grapes
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Kentucky. Own summary with link; no text copied. The page covers several leaf spots together."
+  reviewed_by: null
+  disease_class: Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+  passages:
+    - {id: gis-2, part: treatment, text: "Isariopsis and similar leaf spots of grape rarely reduce the harvest. They seldom appear where fungicides are already used early in the season against the main grape diseases."}
+    - {id: gis-3, part: prevention, text: "Against Isariopsis leaf spot keep grape vines vigorous and let air through by pruning, thinning, wider spacing and weed control."}
+
+- id: ucipm-grape-leafroll
+  title: "Virus Diseases. Grape: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/grape/virus-diseases/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Grape___Leafroll
+  passages:
+    - {id: glr-2, part: treatment, text: "Vines with grape leafroll virus are a source of infection for others. Removing infected vines works best while there are only a few, together with control of mealybugs. A laboratory test confirms the virus."}
+    - {id: glr-3, part: prevention, text: "Plant only certified virus-free grape vines and grafting wood. Mealybugs and scale insects spread leafroll virus, so watch for them and control them."}
+
+- id: ucipm-strawberry-anthracnose
+  title: "Anthracnose. Strawberry: UC IPM Pest Management Guidelines"
+  publisher: University of California Statewide IPM Program
+  url: https://ipm.ucanr.edu/agriculture/strawberry/anthracnose/
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Strawberry___Anthracnose
+  passages:
+    - {id: san-1, part: symptoms, text: "Anthracnose of strawberry makes dark sunken spots on petioles and runners, and round brown or black sunken spots on fruit. Infected crowns are reddish inside and the plant may die."}
+    - {id: san-2, part: treatment, text: "If anthracnose appears on strawberry fruit in a small area after rain, a registered foliar fungicide may stop it from spreading. Cover the fruit well and follow the label."}
+    - {id: san-3, part: prevention, text: "Against strawberry anthracnose rotate crops, wash soil off the plants before planting, clean equipment and replant every year, because the disease builds up in older beds."}
+
+- id: ncsu-strawberry-leaf-scorch
+  title: "Leaf Scorch of Strawberry"
+  publisher: NC State Extension
+  url: https://content.ces.ncsu.edu/leaf-scorch-of-strawberry
+  type: extension guide
+  language: en
+  licence_note: "(c) NC State Extension. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Strawberry___Leaf_scorch
+  passages:
+    - {id: sls-1, part: symptoms, text: "Leaf scorch of strawberry makes irregular dark purple spots without a white centre. They join, the leaf turns reddish and brown and its edges curl."}
+    - {id: sls-2, part: treatment, text: "Remove strawberry leaves and residue after picking to take leaf scorch away from the bed. Fungicides are effective during flowering and in late summer and autumn; follow the label."}
+    - {id: sls-3, part: prevention, text: "Against leaf scorch choose a sunny airy place, leave space between strawberry plants, renew plants often, control weeds, use drip irrigation and do not give extra nitrogen in spring."}
+
+- id: osu-blueberry-rust
+  title: "Blueberry Leaf Rust. Ohioline Fact Sheet"
+  publisher: Ohio State University Extension (Ohioline)
+  url: https://ohioline.osu.edu/factsheet/plpath-fru-43
+  type: extension guide
+  language: en
+  licence_note: "(c) The Ohio State University. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Blueberry___Rust
+  passages:
+    - {id: bbl-1, part: symptoms, text: "Blueberry leaf rust gives small yellow spots that turn reddish-purple, with yellow-orange powder under the leaf."}
+    - {id: bbl-2, part: treatment, text: "Regular sprays against blueberry rust are generally not needed. If the weather strongly favours rust, a registered fungicide can be applied when the first symptoms are seen."}
+    - {id: bbl-3, part: prevention, text: "The best protection from blueberry rust is resistant varieties. Hemlock trees near the planting carry the fungus, and removing them breaks its cycle."}
+
+- id: ufifas-citrus-canker
+  title: "Citrus Canker in Escambia County. UF/IFAS Extension"
+  publisher: University of Florida, IFAS Extension
+  url: https://blogs.ifas.ufl.edu/escambiaco/2022/07/05/citrus-canker-in-escambia-county/
+  type: extension guide
+  language: en
+  licence_note: "(c) University of Florida IFAS Extension. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Orange___Canker
+  passages:
+    - {id: occ-1, part: symptoms, text: "Citrus canker makes raised, crater-like spots on both sides of leaves, on stems and on fruit, later with a yellow halo."}
+    - {id: occ-2, part: treatment, text: "Citrus canker has no cure. If only a few leaves or one branch are infected, cut them off and bag them, and do not compost them. Copper products protect healthy fruit only for a short time. A heavily infected tree should be removed."}
+    - {id: occ-3, part: prevention, text: "Against citrus canker buy trees only from a certified nursery, choose more resistant kinds, and disinfect tools, hands and clothing, because people also spread the bacterium."}
+
+- id: ucmg-zucchini-yellow-mosaic
+  title: "Zucchini Yellow Mosaic Virus. UC Marin Master Gardeners"
+  publisher: University of California Master Gardeners
+  url: https://ucanr.edu/site/uc-marin-master-gardeners/document/zucchini-yellow-mosaic-virus
+  type: extension guide
+  language: en
+  licence_note: "(c) Regents of the University of California. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Squash___Yellow_mosaic_virus
+  passages:
+    - {id: zyg-1, part: symptoms, text: "Yellow mosaic virus of squash clears the veins first, then leaves get a dark and light green or yellow mosaic and become narrow. Fruit is deformed."}
+
+- id: ecucurbit-aphid-viruses
+  title: "Aphid-transmitted Viruses of Cucurbits"
+  publisher: Emerging Viruses in Cucurbits Working Group
+  url: https://ecucurbitviruses.org/resources/fact-sheets-videos/aphid-transmitted-viruses-of-cucurbits/
+  type: extension guide
+  language: en
+  licence_note: "(c) Emerging Viruses in Cucurbits Working Group. Own summary with link; no text copied."
+  reviewed_by: null
+  disease_class: Squash___Yellow_mosaic_virus
+  passages:
+    - {id: zye-2, part: treatment, text: "No product can cure squash plants infected with yellow mosaic virus. Insecticides usually do not stop it either, because aphids pass the virus on faster than the product works."}
+    - {id: zye-3, part: prevention, text: "Against yellow mosaic virus of squash choose resistant or tolerant varieties, lay reflective or straw mulch, which confuses aphids, cover young plants with fine row covers, and remove weeds and volunteer plants."}
