@@ -1,0 +1,7 @@
+.git
+data
+models
+docs
+wandb
+**/__pycache__
+.env
