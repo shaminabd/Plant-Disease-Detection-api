@@ -23,3 +23,11 @@ jobs:
       - run: python -m pytest -v
         env:
           TEST_DATABASE_URL: postgresql+psycopg://plant:plant@localhost:5432/plant_test
+
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp .env.example .env && sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/" .env
+      - run: docker compose config --quiet && docker compose build
+      - run: docker compose up -d --wait --wait-timeout 300 || (docker compose logs backend; exit 1)
